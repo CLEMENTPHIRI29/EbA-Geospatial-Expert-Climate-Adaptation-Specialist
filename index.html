@@ -1,12 +1,3796 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=home.html">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Redirecting...</title>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_64b24fe1b2e48daf7a51dc2ed2f61af8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
 </head>
 <body>
-  <p>If you are not redirected automatically, <a href="home.html">click here</a>.</p>
+    
+    
+            <div class="folium-map" id="map_64b24fe1b2e48daf7a51dc2ed2f61af8" ></div>
+        
 </body>
+<script>
+    
+    
+            var map_64b24fe1b2e48daf7a51dc2ed2f61af8 = L.map(
+                "map_64b24fe1b2e48daf7a51dc2ed2f61af8",
+                {
+                    center: [-15.57072106636364, 34.44774052353537],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2fb53cc28f85b02ec32f3378f60b25c4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2fb53cc28f85b02ec32f3378f60b25c4.addTo(map_64b24fe1b2e48daf7a51dc2ed2f61af8);
+        
+    
+            var marker_cluster_f466352a9c3076e5169899bf3de3c8e7 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_902ef62b5eccf9923c548c3ac77e4399 = L.circleMarker(
+                [-15.487333333333334, 35.03523333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_9bfc639703f8147a5b3173e37ca68f30 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3434e95ea94770d5a76e3985e1dacf68 = $(`<div id="html_3434e95ea94770d5a76e3985e1dacf68" style="width: 100.0%; height: 100.0%;"><b>Mailosi</b><br>TA: Somba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_9bfc639703f8147a5b3173e37ca68f30.setContent(html_3434e95ea94770d5a76e3985e1dacf68);
+            
+        
+
+        circle_marker_902ef62b5eccf9923c548c3ac77e4399.bindPopup(popup_9bfc639703f8147a5b3173e37ca68f30)
+        ;
+
+        
+    
+    
+            circle_marker_902ef62b5eccf9923c548c3ac77e4399.bindTooltip(
+                `<div>
+                     Mailosi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_85914dfd0123eb6efa8fd3d20e820254 = L.circleMarker(
+                [-15.500216666666667, 35.044983333333334],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_cd8d4c3e28ce645cfcd60f664b67819d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_56b8d2b12ceb6b81563384aa1c2d8228 = $(`<div id="html_56b8d2b12ceb6b81563384aa1c2d8228" style="width: 100.0%; height: 100.0%;"><b>Makina</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot, Fruit Tree Nursery, Vetiva Nursery</div>`)[0];
+                popup_cd8d4c3e28ce645cfcd60f664b67819d.setContent(html_56b8d2b12ceb6b81563384aa1c2d8228);
+            
+        
+
+        circle_marker_85914dfd0123eb6efa8fd3d20e820254.bindPopup(popup_cd8d4c3e28ce645cfcd60f664b67819d)
+        ;
+
+        
+    
+    
+            circle_marker_85914dfd0123eb6efa8fd3d20e820254.bindTooltip(
+                `<div>
+                     Makina
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_76265c43f58f9ce07178aa5830d74c6a = L.circleMarker(
+                [-15.531966666666667, 35.033366666666666],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_736ed11b45bea9e7414f590ebc5e4fa9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_42a02944674cf1a587a61e26359a9185 = $(`<div id="html_42a02944674cf1a587a61e26359a9185" style="width: 100.0%; height: 100.0%;"><b>Masanjala</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot, Riverbank protection, Group Vegetable Garden, Fruit Tree Nursery, Shallow well</div>`)[0];
+                popup_736ed11b45bea9e7414f590ebc5e4fa9.setContent(html_42a02944674cf1a587a61e26359a9185);
+            
+        
+
+        circle_marker_76265c43f58f9ce07178aa5830d74c6a.bindPopup(popup_736ed11b45bea9e7414f590ebc5e4fa9)
+        ;
+
+        
+    
+    
+            circle_marker_76265c43f58f9ce07178aa5830d74c6a.bindTooltip(
+                `<div>
+                     Masanjala
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4586229372e37630e58ec07253beca9d = L.circleMarker(
+                [-15.532116666666667, 35.03435],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_d4c25d80be73b4532776f21cd2a8f6cc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fd77b3ccf615c347bf11522dc32ea0b8 = $(`<div id="html_fd77b3ccf615c347bf11522dc32ea0b8" style="width: 100.0%; height: 100.0%;"><b>Matengo</b><br>TA: Somba<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Group Vegetable Garden</div>`)[0];
+                popup_d4c25d80be73b4532776f21cd2a8f6cc.setContent(html_fd77b3ccf615c347bf11522dc32ea0b8);
+            
+        
+
+        circle_marker_4586229372e37630e58ec07253beca9d.bindPopup(popup_d4c25d80be73b4532776f21cd2a8f6cc)
+        ;
+
+        
+    
+    
+            circle_marker_4586229372e37630e58ec07253beca9d.bindTooltip(
+                `<div>
+                     Matengo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_534626ad8cafebb0bdc2a860c2c5d8d3 = L.circleMarker(
+                [-15.508383333333333, 35.02786666666667],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_a8675ed7e3c589a0c7632e6975e10fef = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c6f223cc8b0b2ffd635806699b605bf = $(`<div id="html_0c6f223cc8b0b2ffd635806699b605bf" style="width: 100.0%; height: 100.0%;"><b>Mpopo</b><br>TA: Somba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_a8675ed7e3c589a0c7632e6975e10fef.setContent(html_0c6f223cc8b0b2ffd635806699b605bf);
+            
+        
+
+        circle_marker_534626ad8cafebb0bdc2a860c2c5d8d3.bindPopup(popup_a8675ed7e3c589a0c7632e6975e10fef)
+        ;
+
+        
+    
+    
+            circle_marker_534626ad8cafebb0bdc2a860c2c5d8d3.bindTooltip(
+                `<div>
+                     Mpopo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f4527cb7f32ab0cb8e87a012c4ffbd34 = L.circleMarker(
+                [-15.475966666666666, 35.02531666666667],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_1e3270080f2874fbf655203ab7a26e2e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_32b701d6701a83c5f76654f618fdf7d0 = $(`<div id="html_32b701d6701a83c5f76654f618fdf7d0" style="width: 100.0%; height: 100.0%;"><b>Nkakosya</b><br>TA: Somba<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Eye blow basins</div>`)[0];
+                popup_1e3270080f2874fbf655203ab7a26e2e.setContent(html_32b701d6701a83c5f76654f618fdf7d0);
+            
+        
+
+        circle_marker_f4527cb7f32ab0cb8e87a012c4ffbd34.bindPopup(popup_1e3270080f2874fbf655203ab7a26e2e)
+        ;
+
+        
+    
+    
+            circle_marker_f4527cb7f32ab0cb8e87a012c4ffbd34.bindTooltip(
+                `<div>
+                     Nkakosya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_859b49fb20d92a0ab338b310d4d0df61 = L.circleMarker(
+                [-15.523083333333334, 35.03573333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b67c5bada78cb92011237813de96ce2a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_42c565d777117723bc87c5725e0cafa6 = $(`<div id="html_42c565d777117723bc87c5725e0cafa6" style="width: 100.0%; height: 100.0%;"><b>Pongolani</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot, Riverbank protection</div>`)[0];
+                popup_b67c5bada78cb92011237813de96ce2a.setContent(html_42c565d777117723bc87c5725e0cafa6);
+            
+        
+
+        circle_marker_859b49fb20d92a0ab338b310d4d0df61.bindPopup(popup_b67c5bada78cb92011237813de96ce2a)
+        ;
+
+        
+    
+    
+            circle_marker_859b49fb20d92a0ab338b310d4d0df61.bindTooltip(
+                `<div>
+                     Pongolani
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d02266169f007f893d9c7ec68f139060 = L.circleMarker(
+                [-15.533533333333333, 35.03358333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_caaaa16a20a820483fdcdcbc02c8c79c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3fb47ed7159c0e5a9c3cef86420cfd8b = $(`<div id="html_3fb47ed7159c0e5a9c3cef86420cfd8b" style="width: 100.0%; height: 100.0%;"><b>Shakira</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot, Riverbank protection, Shallow Wells, Group Vegetable Garden</div>`)[0];
+                popup_caaaa16a20a820483fdcdcbc02c8c79c.setContent(html_3fb47ed7159c0e5a9c3cef86420cfd8b);
+            
+        
+
+        circle_marker_d02266169f007f893d9c7ec68f139060.bindPopup(popup_caaaa16a20a820483fdcdcbc02c8c79c)
+        ;
+
+        
+    
+    
+            circle_marker_d02266169f007f893d9c7ec68f139060.bindTooltip(
+                `<div>
+                     Shakira
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9ef31f280f0e8484f89df824999840e7 = L.circleMarker(
+                [-15.5058, 35.040816666666665],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_51898bece04b723430cfa2141c24773d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bf0ee1c0c19f109ef275351c8a1cbcac = $(`<div id="html_bf0ee1c0c19f109ef275351c8a1cbcac" style="width: 100.0%; height: 100.0%;"><b>Solomo</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot, community acess road</div>`)[0];
+                popup_51898bece04b723430cfa2141c24773d.setContent(html_bf0ee1c0c19f109ef275351c8a1cbcac);
+            
+        
+
+        circle_marker_9ef31f280f0e8484f89df824999840e7.bindPopup(popup_51898bece04b723430cfa2141c24773d)
+        ;
+
+        
+    
+    
+            circle_marker_9ef31f280f0e8484f89df824999840e7.bindTooltip(
+                `<div>
+                     Solomo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d52bea21c4e1882b449788160c7772b = L.circleMarker(
+                [-15.521633333333334, 35.025],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_3f27db49e2c90faf4ab0da3635dfffa4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02d12737b1151e37fadfd11020e3f267 = $(`<div id="html_02d12737b1151e37fadfd11020e3f267" style="width: 100.0%; height: 100.0%;"><b>Somba</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot, Shallow Wells </div>`)[0];
+                popup_3f27db49e2c90faf4ab0da3635dfffa4.setContent(html_02d12737b1151e37fadfd11020e3f267);
+            
+        
+
+        circle_marker_6d52bea21c4e1882b449788160c7772b.bindPopup(popup_3f27db49e2c90faf4ab0da3635dfffa4)
+        ;
+
+        
+    
+    
+            circle_marker_6d52bea21c4e1882b449788160c7772b.bindTooltip(
+                `<div>
+                     Somba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0882bb4ebae8dbb0cfc4194f535b0f0a = L.circleMarker(
+                [-15.532066666666667, 35.02545],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_7c0ee477d7159e54c264d2a592bd8017 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ad34d8b63c904baadc6c6e8d51ce8da0 = $(`<div id="html_ad34d8b63c904baadc6c6e8d51ce8da0" style="width: 100.0%; height: 100.0%;"><b>Somola</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot</div>`)[0];
+                popup_7c0ee477d7159e54c264d2a592bd8017.setContent(html_ad34d8b63c904baadc6c6e8d51ce8da0);
+            
+        
+
+        circle_marker_0882bb4ebae8dbb0cfc4194f535b0f0a.bindPopup(popup_7c0ee477d7159e54c264d2a592bd8017)
+        ;
+
+        
+    
+    
+            circle_marker_0882bb4ebae8dbb0cfc4194f535b0f0a.bindTooltip(
+                `<div>
+                     Somola
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_929cb55061cb1a6a73258e81d81618ba = L.circleMarker(
+                [-15.469033333333334, 35.01905],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_745a3e6f0fcbc8550cae7a6a81fcd180 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d7bb7de5a6796f4931db4a046386954f = $(`<div id="html_d7bb7de5a6796f4931db4a046386954f" style="width: 100.0%; height: 100.0%;"><b>Stuwadi</b><br>TA: Somba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_745a3e6f0fcbc8550cae7a6a81fcd180.setContent(html_d7bb7de5a6796f4931db4a046386954f);
+            
+        
+
+        circle_marker_929cb55061cb1a6a73258e81d81618ba.bindPopup(popup_745a3e6f0fcbc8550cae7a6a81fcd180)
+        ;
+
+        
+    
+    
+            circle_marker_929cb55061cb1a6a73258e81d81618ba.bindTooltip(
+                `<div>
+                     Stuwadi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_855dfa6134c06160ad8b7e1699188abc = L.circleMarker(
+                [-15.52895, 35.03593333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_185c4c166798521b00d42a6d817bd1a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_615156edacd605d8039a0c45c35f2238 = $(`<div id="html_615156edacd605d8039a0c45c35f2238" style="width: 100.0%; height: 100.0%;"><b>Tepeka</b><br>TA: Somba<br>Activities: Swales,Checkdam, Woodlot</div>`)[0];
+                popup_185c4c166798521b00d42a6d817bd1a3.setContent(html_615156edacd605d8039a0c45c35f2238);
+            
+        
+
+        circle_marker_855dfa6134c06160ad8b7e1699188abc.bindPopup(popup_185c4c166798521b00d42a6d817bd1a3)
+        ;
+
+        
+    
+    
+            circle_marker_855dfa6134c06160ad8b7e1699188abc.bindTooltip(
+                `<div>
+                     Tepeka
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_76c3f617477bf9336aea64ca5c3e20ed = L.circleMarker(
+                [-15.548333333333334, 35.04],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_0ec1b12e5b5ca1f6f36b9b66bd983ea1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_aa58cc871faa4f45f85bf467889b96f5 = $(`<div id="html_aa58cc871faa4f45f85bf467889b96f5" style="width: 100.0%; height: 100.0%;"><b>Chande 1</b><br>TA: Undi<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Riverbank protection</div>`)[0];
+                popup_0ec1b12e5b5ca1f6f36b9b66bd983ea1.setContent(html_aa58cc871faa4f45f85bf467889b96f5);
+            
+        
+
+        circle_marker_76c3f617477bf9336aea64ca5c3e20ed.bindPopup(popup_0ec1b12e5b5ca1f6f36b9b66bd983ea1)
+        ;
+
+        
+    
+    
+            circle_marker_76c3f617477bf9336aea64ca5c3e20ed.bindTooltip(
+                `<div>
+                     Chande 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0d072fa734b25cbd003cb58f83991c01 = L.circleMarker(
+                [-15.5525, 35.04277777777778],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_e9c5442eea1155fe4a80d34ff8eacd24 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f10d5d878814e6ff2fcf043c7f5da75f = $(`<div id="html_f10d5d878814e6ff2fcf043c7f5da75f" style="width: 100.0%; height: 100.0%;"><b>Chande 2</b><br>TA: Undi<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Riverbank protection</div>`)[0];
+                popup_e9c5442eea1155fe4a80d34ff8eacd24.setContent(html_f10d5d878814e6ff2fcf043c7f5da75f);
+            
+        
+
+        circle_marker_0d072fa734b25cbd003cb58f83991c01.bindPopup(popup_e9c5442eea1155fe4a80d34ff8eacd24)
+        ;
+
+        
+    
+    
+            circle_marker_0d072fa734b25cbd003cb58f83991c01.bindTooltip(
+                `<div>
+                     Chande 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c44995b78d78a5f5e7624f9725796a1 = L.circleMarker(
+                [-15.524722222222223, 35.07638888888889],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_89e130cdb635719761a0488917a52ccc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_92e8707a9342a9382a0f0d7cd938fc48 = $(`<div id="html_92e8707a9342a9382a0f0d7cd938fc48" style="width: 100.0%; height: 100.0%;"><b>Chikale</b><br>TA: Undi<br>Activities: Swales,Deep trench, Checkdam, Woodlot, Vetiva Nursery</div>`)[0];
+                popup_89e130cdb635719761a0488917a52ccc.setContent(html_92e8707a9342a9382a0f0d7cd938fc48);
+            
+        
+
+        circle_marker_5c44995b78d78a5f5e7624f9725796a1.bindPopup(popup_89e130cdb635719761a0488917a52ccc)
+        ;
+
+        
+    
+    
+            circle_marker_5c44995b78d78a5f5e7624f9725796a1.bindTooltip(
+                `<div>
+                     Chikale
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54b28f575e96e9f2191581f9e9910c02 = L.circleMarker(
+                [-15.54, 35.06722222222223],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_e5df12179661c35d73099eadc02303f9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_735905d3a4e565a0b26f24eefebd425b = $(`<div id="html_735905d3a4e565a0b26f24eefebd425b" style="width: 100.0%; height: 100.0%;"><b>Katausi</b><br>TA: Undi<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_e5df12179661c35d73099eadc02303f9.setContent(html_735905d3a4e565a0b26f24eefebd425b);
+            
+        
+
+        circle_marker_54b28f575e96e9f2191581f9e9910c02.bindPopup(popup_e5df12179661c35d73099eadc02303f9)
+        ;
+
+        
+    
+    
+            circle_marker_54b28f575e96e9f2191581f9e9910c02.bindTooltip(
+                `<div>
+                     Katausi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_188b8146d37e6bf426e8bfe1a5f45aad = L.circleMarker(
+                [-15.543055555555556, 35.0775],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_075fe4369d6ccc2997c75692f45d5d68 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_475ed9ce6f13e4fcb3beb5135a1a122a = $(`<div id="html_475ed9ce6f13e4fcb3beb5135a1a122a" style="width: 100.0%; height: 100.0%;"><b>Kumbewe</b><br>TA: Undi<br>Activities: Swales,Checkdam, Woodlot, Vetiva Nursery, Community Access Road</div>`)[0];
+                popup_075fe4369d6ccc2997c75692f45d5d68.setContent(html_475ed9ce6f13e4fcb3beb5135a1a122a);
+            
+        
+
+        circle_marker_188b8146d37e6bf426e8bfe1a5f45aad.bindPopup(popup_075fe4369d6ccc2997c75692f45d5d68)
+        ;
+
+        
+    
+    
+            circle_marker_188b8146d37e6bf426e8bfe1a5f45aad.bindTooltip(
+                `<div>
+                     Kumbewe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f3ff824e0fefa62868bea372e77f6cf4 = L.circleMarker(
+                [-15.541666666666666, 35.04861111111111],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_5467231a44d45f9e8c72150a891f0347 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_019a64be1fb8c814636188a239862987 = $(`<div id="html_019a64be1fb8c814636188a239862987" style="width: 100.0%; height: 100.0%;"><b>M'buka</b><br>TA: Undi<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Community Access Road, Vetiva Nursery, Fruit Tree Nurswery, Eye blow basins, For</div>`)[0];
+                popup_5467231a44d45f9e8c72150a891f0347.setContent(html_019a64be1fb8c814636188a239862987);
+            
+        
+
+        circle_marker_f3ff824e0fefa62868bea372e77f6cf4.bindPopup(popup_5467231a44d45f9e8c72150a891f0347)
+        ;
+
+        
+    
+    
+            circle_marker_f3ff824e0fefa62868bea372e77f6cf4.bindTooltip(
+                `<div>
+                     M'buka
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0d898e40ee54529574aff7a93ce1597c = L.circleMarker(
+                [-15.5475, 35.07166666666667],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b209a921fbb6233b909f5c64c2530a76 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_88c4f24cf7d3ea0a19e13d06596053dc = $(`<div id="html_88c4f24cf7d3ea0a19e13d06596053dc" style="width: 100.0%; height: 100.0%;"><b>Mposa</b><br>TA: Undi<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Community Access Road, Vetiva Nursery, Fruit Tree Nurswery, Eye blow basins, For</div>`)[0];
+                popup_b209a921fbb6233b909f5c64c2530a76.setContent(html_88c4f24cf7d3ea0a19e13d06596053dc);
+            
+        
+
+        circle_marker_0d898e40ee54529574aff7a93ce1597c.bindPopup(popup_b209a921fbb6233b909f5c64c2530a76)
+        ;
+
+        
+    
+    
+            circle_marker_0d898e40ee54529574aff7a93ce1597c.bindTooltip(
+                `<div>
+                     Mposa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6e5cb642eb0a72b757773771f033dd4 = L.circleMarker(
+                [-15.542777777777777, 35.06944444444445],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_46505b2d3f7df1879b1aa46b014660a5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_306b2fa83a8e4b2cba482a8031abb6e8 = $(`<div id="html_306b2fa83a8e4b2cba482a8031abb6e8" style="width: 100.0%; height: 100.0%;"><b>Mtotela</b><br>TA: Undi<br>Activities: Swales,Checkdam, Woodlot</div>`)[0];
+                popup_46505b2d3f7df1879b1aa46b014660a5.setContent(html_306b2fa83a8e4b2cba482a8031abb6e8);
+            
+        
+
+        circle_marker_a6e5cb642eb0a72b757773771f033dd4.bindPopup(popup_46505b2d3f7df1879b1aa46b014660a5)
+        ;
+
+        
+    
+    
+            circle_marker_a6e5cb642eb0a72b757773771f033dd4.bindTooltip(
+                `<div>
+                     Mtotela
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e98e8dae7681f50b4b3079dc441d10c5 = L.circleMarker(
+                [-15.537777777777778, 35.06333333333333],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_5d2d55a163d57cb820d604d5647f43c2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dd587bbbfd1e1dec1167e12d1481855e = $(`<div id="html_dd587bbbfd1e1dec1167e12d1481855e" style="width: 100.0%; height: 100.0%;"><b>Mwasiya</b><br>TA: Undi<br>Activities: Swales,Checkdam, Woodlot</div>`)[0];
+                popup_5d2d55a163d57cb820d604d5647f43c2.setContent(html_dd587bbbfd1e1dec1167e12d1481855e);
+            
+        
+
+        circle_marker_e98e8dae7681f50b4b3079dc441d10c5.bindPopup(popup_5d2d55a163d57cb820d604d5647f43c2)
+        ;
+
+        
+    
+    
+            circle_marker_e98e8dae7681f50b4b3079dc441d10c5.bindTooltip(
+                `<div>
+                     Mwasiya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bf27e123cb2cc9c808b9642f89c653e5 = L.circleMarker(
+                [-15.494783333333334, 35.0362],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_7dc4c4b0dc74e7b3d9f8359481365efb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c9d789d2ad172807df44afbe0c76e915 = $(`<div id="html_c9d789d2ad172807df44afbe0c76e915" style="width: 100.0%; height: 100.0%;"><b>Ntalika</b><br>TA: Undi<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_7dc4c4b0dc74e7b3d9f8359481365efb.setContent(html_c9d789d2ad172807df44afbe0c76e915);
+            
+        
+
+        circle_marker_bf27e123cb2cc9c808b9642f89c653e5.bindPopup(popup_7dc4c4b0dc74e7b3d9f8359481365efb)
+        ;
+
+        
+    
+    
+            circle_marker_bf27e123cb2cc9c808b9642f89c653e5.bindTooltip(
+                `<div>
+                     Ntalika
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_418d8b96f2517adccd1a8c0ef87a0e93 = L.circleMarker(
+                [-15.52505, 35.04258333333333],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_71da55f5ab8e504f517b7e6a957f38f0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cfa58961373a95d69385b43f44049990 = $(`<div id="html_cfa58961373a95d69385b43f44049990" style="width: 100.0%; height: 100.0%;"><b>Saimala</b><br>TA: Undi<br>Activities: Swales,Checkdam, Woodlot, Shallow Wells </div>`)[0];
+                popup_71da55f5ab8e504f517b7e6a957f38f0.setContent(html_cfa58961373a95d69385b43f44049990);
+            
+        
+
+        circle_marker_418d8b96f2517adccd1a8c0ef87a0e93.bindPopup(popup_71da55f5ab8e504f517b7e6a957f38f0)
+        ;
+
+        
+    
+    
+            circle_marker_418d8b96f2517adccd1a8c0ef87a0e93.bindTooltip(
+                `<div>
+                     Saimala
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7c2f7096159a9aaec69da9c779d8c8e = L.circleMarker(
+                [-15.517, 35.05403333333334],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_d34ac92351715de93a3587d593edcc9f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c342444d7c587192dbf3f713d1946edf = $(`<div id="html_c342444d7c587192dbf3f713d1946edf" style="width: 100.0%; height: 100.0%;"><b>Undi</b><br>TA: Undi<br>Activities: Swales, Checkdam, Woodlot, Riverbank protection</div>`)[0];
+                popup_d34ac92351715de93a3587d593edcc9f.setContent(html_c342444d7c587192dbf3f713d1946edf);
+            
+        
+
+        circle_marker_e7c2f7096159a9aaec69da9c779d8c8e.bindPopup(popup_d34ac92351715de93a3587d593edcc9f)
+        ;
+
+        
+    
+    
+            circle_marker_e7c2f7096159a9aaec69da9c779d8c8e.bindTooltip(
+                `<div>
+                     Undi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8153dd3a67150baa560cb80759c6411d = L.circleMarker(
+                [-15.4357, 35.04628],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_8c70eccfffc9eab6db6594fa9623c0fe = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c2b04954177bf48074aaf3a39850e043 = $(`<div id="html_c2b04954177bf48074aaf3a39850e043" style="width: 100.0%; height: 100.0%;"><b>Bota</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot, Vetiva Nursery, Community Aceess Road</div>`)[0];
+                popup_8c70eccfffc9eab6db6594fa9623c0fe.setContent(html_c2b04954177bf48074aaf3a39850e043);
+            
+        
+
+        circle_marker_8153dd3a67150baa560cb80759c6411d.bindPopup(popup_8c70eccfffc9eab6db6594fa9623c0fe)
+        ;
+
+        
+    
+    
+            circle_marker_8153dd3a67150baa560cb80759c6411d.bindTooltip(
+                `<div>
+                     Bota
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4ef95df8663fdb8095db74a147dfc654 = L.circleMarker(
+                [-15.45779, 35.0452],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_83f2ea5fb9d49afde0e994eb6cd06e4a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f1b57531e23066ea1cb7d98dc40c4452 = $(`<div id="html_f1b57531e23066ea1cb7d98dc40c4452" style="width: 100.0%; height: 100.0%;"><b>Chibweya</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot, Vetiva Nursery, Community Aceess Road</div>`)[0];
+                popup_83f2ea5fb9d49afde0e994eb6cd06e4a.setContent(html_f1b57531e23066ea1cb7d98dc40c4452);
+            
+        
+
+        circle_marker_4ef95df8663fdb8095db74a147dfc654.bindPopup(popup_83f2ea5fb9d49afde0e994eb6cd06e4a)
+        ;
+
+        
+    
+    
+            circle_marker_4ef95df8663fdb8095db74a147dfc654.bindTooltip(
+                `<div>
+                     Chibweya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f98deb8dde68d4f4a64ad6b0c1e5feb = L.circleMarker(
+                [-15.5422, 35.03508],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_3fec62aa33d9f1e84f02e768d2c99c4d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f1e63e19284e0a7dfbe7aaf00fb388c6 = $(`<div id="html_f1e63e19284e0a7dfbe7aaf00fb388c6" style="width: 100.0%; height: 100.0%;"><b>Kadewere</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot, Fruit Tree Nursery</div>`)[0];
+                popup_3fec62aa33d9f1e84f02e768d2c99c4d.setContent(html_f1e63e19284e0a7dfbe7aaf00fb388c6);
+            
+        
+
+        circle_marker_6f98deb8dde68d4f4a64ad6b0c1e5feb.bindPopup(popup_3fec62aa33d9f1e84f02e768d2c99c4d)
+        ;
+
+        
+    
+    
+            circle_marker_6f98deb8dde68d4f4a64ad6b0c1e5feb.bindTooltip(
+                `<div>
+                     Kadewere
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e73d51f7ebb346b51829c39201b9a8ab = L.circleMarker(
+                [-15.42408, 35.02835],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_0e7bdf635663789685e32006fb64ce52 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e9cdc77f475bb48fbec41de3b31b0813 = $(`<div id="html_e9cdc77f475bb48fbec41de3b31b0813" style="width: 100.0%; height: 100.0%;"><b>Lunguzi</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_0e7bdf635663789685e32006fb64ce52.setContent(html_e9cdc77f475bb48fbec41de3b31b0813);
+            
+        
+
+        circle_marker_e73d51f7ebb346b51829c39201b9a8ab.bindPopup(popup_0e7bdf635663789685e32006fb64ce52)
+        ;
+
+        
+    
+    
+            circle_marker_e73d51f7ebb346b51829c39201b9a8ab.bindTooltip(
+                `<div>
+                     Lunguzi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d0bb056119d91df936f8f5c28359d59 = L.circleMarker(
+                [-15.45109, 35.05107],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_ef279ac40ed5c87d6e975392ca92137c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4099f013aba3eb08133cd1b7d9e78baf = $(`<div id="html_4099f013aba3eb08133cd1b7d9e78baf" style="width: 100.0%; height: 100.0%;"><b>Mchenga</b><br>TA: Lunguzi<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Vetiva Nursery, Community Aceess Road, Shallow Wells</div>`)[0];
+                popup_ef279ac40ed5c87d6e975392ca92137c.setContent(html_4099f013aba3eb08133cd1b7d9e78baf);
+            
+        
+
+        circle_marker_7d0bb056119d91df936f8f5c28359d59.bindPopup(popup_ef279ac40ed5c87d6e975392ca92137c)
+        ;
+
+        
+    
+    
+            circle_marker_7d0bb056119d91df936f8f5c28359d59.bindTooltip(
+                `<div>
+                     Mchenga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ada174b383bfb79afcd8162dafeeb385 = L.circleMarker(
+                [-15.43307, 35.03238],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_785c03267c95829f0aebc983bedb00a2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2384c15c56d28a1c072fb2109b2cbab0 = $(`<div id="html_2384c15c56d28a1c072fb2109b2cbab0" style="width: 100.0%; height: 100.0%;"><b>Mtusa</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot, Fruit Tree Nursery</div>`)[0];
+                popup_785c03267c95829f0aebc983bedb00a2.setContent(html_2384c15c56d28a1c072fb2109b2cbab0);
+            
+        
+
+        circle_marker_ada174b383bfb79afcd8162dafeeb385.bindPopup(popup_785c03267c95829f0aebc983bedb00a2)
+        ;
+
+        
+    
+    
+            circle_marker_ada174b383bfb79afcd8162dafeeb385.bindTooltip(
+                `<div>
+                     Mtusa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b51bcd2a9f624fc2f751338c0d193228 = L.circleMarker(
+                [-15.43931, 35.0404],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_f77211a21aec561c160cb3e1b9564d01 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_99a4e30db54a0d845177c44728e2bbd3 = $(`<div id="html_99a4e30db54a0d845177c44728e2bbd3" style="width: 100.0%; height: 100.0%;"><b>Nakhombe</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot, Fruit Tree Nursery, Shallo Wells</div>`)[0];
+                popup_f77211a21aec561c160cb3e1b9564d01.setContent(html_99a4e30db54a0d845177c44728e2bbd3);
+            
+        
+
+        circle_marker_b51bcd2a9f624fc2f751338c0d193228.bindPopup(popup_f77211a21aec561c160cb3e1b9564d01)
+        ;
+
+        
+    
+    
+            circle_marker_b51bcd2a9f624fc2f751338c0d193228.bindTooltip(
+                `<div>
+                     Nakhombe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24bce1f5b71030e82f39170b2d9b57e8 = L.circleMarker(
+                [-15.43024, 0.3502919],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_cd1c5b3ced3c2157caf374befb51e20f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_525e0c17c8e1e501e0f171e1ff29325c = $(`<div id="html_525e0c17c8e1e501e0f171e1ff29325c" style="width: 100.0%; height: 100.0%;"><b>Thyoleni</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_cd1c5b3ced3c2157caf374befb51e20f.setContent(html_525e0c17c8e1e501e0f171e1ff29325c);
+            
+        
+
+        circle_marker_24bce1f5b71030e82f39170b2d9b57e8.bindPopup(popup_cd1c5b3ced3c2157caf374befb51e20f)
+        ;
+
+        
+    
+    
+            circle_marker_24bce1f5b71030e82f39170b2d9b57e8.bindTooltip(
+                `<div>
+                     Thyoleni
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7aadf4e4040d40109efaec9d32950f3b = L.circleMarker(
+                [-15.46168, 35.03134],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_4f86311f96cdaff3072750f520285fa4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d4946cd22c2ec30343f9c0d14c89bd57 = $(`<div id="html_d4946cd22c2ec30343f9c0d14c89bd57" style="width: 100.0%; height: 100.0%;"><b>Yurusu</b><br>TA: Lunguzi<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_4f86311f96cdaff3072750f520285fa4.setContent(html_d4946cd22c2ec30343f9c0d14c89bd57);
+            
+        
+
+        circle_marker_7aadf4e4040d40109efaec9d32950f3b.bindPopup(popup_4f86311f96cdaff3072750f520285fa4)
+        ;
+
+        
+    
+    
+            circle_marker_7aadf4e4040d40109efaec9d32950f3b.bindTooltip(
+                `<div>
+                     Yurusu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73a17b059f9a73b22172ed780452edce = L.circleMarker(
+                [-15.49201, 35.08722],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_7d20064a6bb6db2ad8e723d016735516 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e9c99d840dd2759b63b5888fad5561dd = $(`<div id="html_e9c99d840dd2759b63b5888fad5561dd" style="width: 100.0%; height: 100.0%;"><b>Chatama</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot. Shallow Wells, Community Access Road</div>`)[0];
+                popup_7d20064a6bb6db2ad8e723d016735516.setContent(html_e9c99d840dd2759b63b5888fad5561dd);
+            
+        
+
+        circle_marker_73a17b059f9a73b22172ed780452edce.bindPopup(popup_7d20064a6bb6db2ad8e723d016735516)
+        ;
+
+        
+    
+    
+            circle_marker_73a17b059f9a73b22172ed780452edce.bindTooltip(
+                `<div>
+                     Chatama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_01f21141a1bf4e028d2a8c68c39f99e2 = L.circleMarker(
+                [-15.47831, 35.06394],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_f1438e07aaa094f3800f6ea40aec9926 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_486a2c6e1577acb7ee9a467d3983fb3e = $(`<div id="html_486a2c6e1577acb7ee9a467d3983fb3e" style="width: 100.0%; height: 100.0%;"><b>Chombo</b><br>TA: Mkumba<br>Activities: Swales,Checkdam, Woodlot, Shallow Wells </div>`)[0];
+                popup_f1438e07aaa094f3800f6ea40aec9926.setContent(html_486a2c6e1577acb7ee9a467d3983fb3e);
+            
+        
+
+        circle_marker_01f21141a1bf4e028d2a8c68c39f99e2.bindPopup(popup_f1438e07aaa094f3800f6ea40aec9926)
+        ;
+
+        
+    
+    
+            circle_marker_01f21141a1bf4e028d2a8c68c39f99e2.bindTooltip(
+                `<div>
+                     Chombo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1365d7a2cc13cf763ced0b0c88e182f8 = L.circleMarker(
+                [-15.48421, 35.05632],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_e34cb4bbf101942d993433bddeed4cbc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_efbda9735ccc23b57aac6f84545680f8 = $(`<div id="html_efbda9735ccc23b57aac6f84545680f8" style="width: 100.0%; height: 100.0%;"><b>Gombe</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Vetiva Nursery, Shallow Wells</div>`)[0];
+                popup_e34cb4bbf101942d993433bddeed4cbc.setContent(html_efbda9735ccc23b57aac6f84545680f8);
+            
+        
+
+        circle_marker_1365d7a2cc13cf763ced0b0c88e182f8.bindPopup(popup_e34cb4bbf101942d993433bddeed4cbc)
+        ;
+
+        
+    
+    
+            circle_marker_1365d7a2cc13cf763ced0b0c88e182f8.bindTooltip(
+                `<div>
+                     Gombe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_28857c2a4ce505d350e6a3aaa0103a7b = L.circleMarker(
+                [-15.49321, 35.1008],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6a18c0425e39e9fe71243fc6a85882bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4acb4327706b62db8879f408a6b9455b = $(`<div id="html_4acb4327706b62db8879f408a6b9455b" style="width: 100.0%; height: 100.0%;"><b>Jordani</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Community Access Road, Vetiva Nursery, Fruit Tree Nurswery, Eye blow basins, For</div>`)[0];
+                popup_6a18c0425e39e9fe71243fc6a85882bf.setContent(html_4acb4327706b62db8879f408a6b9455b);
+            
+        
+
+        circle_marker_28857c2a4ce505d350e6a3aaa0103a7b.bindPopup(popup_6a18c0425e39e9fe71243fc6a85882bf)
+        ;
+
+        
+    
+    
+            circle_marker_28857c2a4ce505d350e6a3aaa0103a7b.bindTooltip(
+                `<div>
+                     Jordani
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a38792ee8ec4d91325c1d6501f8ef4d0 = L.circleMarker(
+                [-15.49262, 35.09511],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_9d7e6e0f1ea2225489bfe5a135ec8c0b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8a4b1c9adcde960a231cc0a87b8da8e9 = $(`<div id="html_8a4b1c9adcde960a231cc0a87b8da8e9" style="width: 100.0%; height: 100.0%;"><b>Kutchiri</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Fruit Tree Nurswery, Eye blow basins, Forest Enrichment, Shallow Wells</div>`)[0];
+                popup_9d7e6e0f1ea2225489bfe5a135ec8c0b.setContent(html_8a4b1c9adcde960a231cc0a87b8da8e9);
+            
+        
+
+        circle_marker_a38792ee8ec4d91325c1d6501f8ef4d0.bindPopup(popup_9d7e6e0f1ea2225489bfe5a135ec8c0b)
+        ;
+
+        
+    
+    
+            circle_marker_a38792ee8ec4d91325c1d6501f8ef4d0.bindTooltip(
+                `<div>
+                     Kutchiri
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_39fb8bf7680d76b361f0be39dcb58505 = L.circleMarker(
+                [-15.50001, 35.04671],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_2844ddddf16624f3b7fbfdc6fce3c333 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_37624a7674bc17f754a734221a3f2345 = $(`<div id="html_37624a7674bc17f754a734221a3f2345" style="width: 100.0%; height: 100.0%;"><b>Lipugama</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot. Shallow Wells, Community Access Road</div>`)[0];
+                popup_2844ddddf16624f3b7fbfdc6fce3c333.setContent(html_37624a7674bc17f754a734221a3f2345);
+            
+        
+
+        circle_marker_39fb8bf7680d76b361f0be39dcb58505.bindPopup(popup_2844ddddf16624f3b7fbfdc6fce3c333)
+        ;
+
+        
+    
+    
+            circle_marker_39fb8bf7680d76b361f0be39dcb58505.bindTooltip(
+                `<div>
+                     Lipugama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_15170a0fc00fb226366a51c828a0ad60 = L.circleMarker(
+                [-15.4875, 35.07542],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6027cb8a11b70727bad2ac1f3c3aa44b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe687cc0000dc0a40c6124de15b56104 = $(`<div id="html_fe687cc0000dc0a40c6124de15b56104" style="width: 100.0%; height: 100.0%;"><b>Malenga</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot. Shallow Wells, Community Access Road</div>`)[0];
+                popup_6027cb8a11b70727bad2ac1f3c3aa44b.setContent(html_fe687cc0000dc0a40c6124de15b56104);
+            
+        
+
+        circle_marker_15170a0fc00fb226366a51c828a0ad60.bindPopup(popup_6027cb8a11b70727bad2ac1f3c3aa44b)
+        ;
+
+        
+    
+    
+            circle_marker_15170a0fc00fb226366a51c828a0ad60.bindTooltip(
+                `<div>
+                     Malenga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c9e9309fdbf17450ee7d37e0abda41c7 = L.circleMarker(
+                [-15.49504, 35.05022],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_c0aaf3e9759248baf85e2dee377e7e7a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_003935e7272b040f19e47a226d731ba3 = $(`<div id="html_003935e7272b040f19e47a226d731ba3" style="width: 100.0%; height: 100.0%;"><b>Mbuni</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_c0aaf3e9759248baf85e2dee377e7e7a.setContent(html_003935e7272b040f19e47a226d731ba3);
+            
+        
+
+        circle_marker_c9e9309fdbf17450ee7d37e0abda41c7.bindPopup(popup_c0aaf3e9759248baf85e2dee377e7e7a)
+        ;
+
+        
+    
+    
+            circle_marker_c9e9309fdbf17450ee7d37e0abda41c7.bindTooltip(
+                `<div>
+                     Mbuni
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_75c53c321849a7732a3d3e881af68dd7 = L.circleMarker(
+                [-15.4764, 35.05949],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_e0ff5050ba1a30dab0fbc431df843116 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5638ff0981d55ac73cce8d2224adaa50 = $(`<div id="html_5638ff0981d55ac73cce8d2224adaa50" style="width: 100.0%; height: 100.0%;"><b>Mkumba</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot. Shallow Wells, Community Access Road, Vetiva Nursery, Fruit Tree Nursery</div>`)[0];
+                popup_e0ff5050ba1a30dab0fbc431df843116.setContent(html_5638ff0981d55ac73cce8d2224adaa50);
+            
+        
+
+        circle_marker_75c53c321849a7732a3d3e881af68dd7.bindPopup(popup_e0ff5050ba1a30dab0fbc431df843116)
+        ;
+
+        
+    
+    
+            circle_marker_75c53c321849a7732a3d3e881af68dd7.bindTooltip(
+                `<div>
+                     Mkumba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f296dfd3939c0fc74575f5a49d6abd7a = L.circleMarker(
+                [-15.47619, 35.05038],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b1ac4630b3c9f7016ef9377632b47cbf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_15d3abab5bf42751be94843da069194c = $(`<div id="html_15d3abab5bf42751be94843da069194c" style="width: 100.0%; height: 100.0%;"><b>Mkwanda</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_b1ac4630b3c9f7016ef9377632b47cbf.setContent(html_15d3abab5bf42751be94843da069194c);
+            
+        
+
+        circle_marker_f296dfd3939c0fc74575f5a49d6abd7a.bindPopup(popup_b1ac4630b3c9f7016ef9377632b47cbf)
+        ;
+
+        
+    
+    
+            circle_marker_f296dfd3939c0fc74575f5a49d6abd7a.bindTooltip(
+                `<div>
+                     Mkwanda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_89da41dbd14c7672822b837f061651f0 = L.circleMarker(
+                [-15.49459, 35.1069],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_1cf27ccb63899e996267e2afff01c030 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f006e5b618d402e113628f12e4c31e61 = $(`<div id="html_f006e5b618d402e113628f12e4c31e61" style="width: 100.0%; height: 100.0%;"><b>Nakhwala</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot, Eye blow basins, Forest Enrichment, Shallow Wells, Group Vegetable Garden</div>`)[0];
+                popup_1cf27ccb63899e996267e2afff01c030.setContent(html_f006e5b618d402e113628f12e4c31e61);
+            
+        
+
+        circle_marker_89da41dbd14c7672822b837f061651f0.bindPopup(popup_1cf27ccb63899e996267e2afff01c030)
+        ;
+
+        
+    
+    
+            circle_marker_89da41dbd14c7672822b837f061651f0.bindTooltip(
+                `<div>
+                     Nakhwala
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8f4fe4bf53019585119192d6e394a866 = L.circleMarker(
+                [-15.49384, 35.05312],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_9f8e714c30c0909118d9132c1236ef4f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_53579dcfbc18e15566b285ba7df95573 = $(`<div id="html_53579dcfbc18e15566b285ba7df95573" style="width: 100.0%; height: 100.0%;"><b>Sumani</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_9f8e714c30c0909118d9132c1236ef4f.setContent(html_53579dcfbc18e15566b285ba7df95573);
+            
+        
+
+        circle_marker_8f4fe4bf53019585119192d6e394a866.bindPopup(popup_9f8e714c30c0909118d9132c1236ef4f)
+        ;
+
+        
+    
+    
+            circle_marker_8f4fe4bf53019585119192d6e394a866.bindTooltip(
+                `<div>
+                     Sumani
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c750289b721bfec5a6d25ff0ec6e1bf8 = L.circleMarker(
+                [-15.49544, 35.07954],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_3e83cd23242c021dfdc7b0ecfbc225d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5b6e0c3e98c9e91f1396f431f6773299 = $(`<div id="html_5b6e0c3e98c9e91f1396f431f6773299" style="width: 100.0%; height: 100.0%;"><b>Wasi Mkumba</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_3e83cd23242c021dfdc7b0ecfbc225d6.setContent(html_5b6e0c3e98c9e91f1396f431f6773299);
+            
+        
+
+        circle_marker_c750289b721bfec5a6d25ff0ec6e1bf8.bindPopup(popup_3e83cd23242c021dfdc7b0ecfbc225d6)
+        ;
+
+        
+    
+    
+            circle_marker_c750289b721bfec5a6d25ff0ec6e1bf8.bindTooltip(
+                `<div>
+                     Wasi Mkumba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a33e19f24a36f37d147cf2f85fd772fd = L.circleMarker(
+                [-15.4964, 35.05791],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_84dca045e29007e698daf7fde8eb7bcb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f15a15e17b7f82ee74137278b0d1e346 = $(`<div id="html_f15a15e17b7f82ee74137278b0d1e346" style="width: 100.0%; height: 100.0%;"><b>Yotamu</b><br>TA: Mkumba<br>Activities: Swales, Deep trench, Checkdam, Woodlot</div>`)[0];
+                popup_84dca045e29007e698daf7fde8eb7bcb.setContent(html_f15a15e17b7f82ee74137278b0d1e346);
+            
+        
+
+        circle_marker_a33e19f24a36f37d147cf2f85fd772fd.bindPopup(popup_84dca045e29007e698daf7fde8eb7bcb)
+        ;
+
+        
+    
+    
+            circle_marker_a33e19f24a36f37d147cf2f85fd772fd.bindTooltip(
+                `<div>
+                     Yotamu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99054931195f91262dc71b71ddc520f3 = L.circleMarker(
+                [-15.55165, 35.102783333333335],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_d29dcf26a21d8aad66e7cedcd9758323 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0692983e4633e48d8b47dd5f34b71883 = $(`<div id="html_0692983e4633e48d8b47dd5f34b71883" style="width: 100.0%; height: 100.0%;"><b>Chakwiya</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_d29dcf26a21d8aad66e7cedcd9758323.setContent(html_0692983e4633e48d8b47dd5f34b71883);
+            
+        
+
+        circle_marker_99054931195f91262dc71b71ddc520f3.bindPopup(popup_d29dcf26a21d8aad66e7cedcd9758323)
+        ;
+
+        
+    
+    
+            circle_marker_99054931195f91262dc71b71ddc520f3.bindTooltip(
+                `<div>
+                     Chakwiya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_967f814749f1d3f677265478fededa03 = L.circleMarker(
+                [-15.52915, 35.11278333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_83bfe7855821a5198693f1a781613753 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f5e7579dc9999aaa018a06733becbb18 = $(`<div id="html_f5e7579dc9999aaa018a06733becbb18" style="width: 100.0%; height: 100.0%;"><b>Chimtengo 1</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_83bfe7855821a5198693f1a781613753.setContent(html_f5e7579dc9999aaa018a06733becbb18);
+            
+        
+
+        circle_marker_967f814749f1d3f677265478fededa03.bindPopup(popup_83bfe7855821a5198693f1a781613753)
+        ;
+
+        
+    
+    
+            circle_marker_967f814749f1d3f677265478fededa03.bindTooltip(
+                `<div>
+                     Chimtengo 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2267b15439ca224141fe8c66d6635fc9 = L.circleMarker(
+                [-15.52915, 0.5852130555555556],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_35cfe6f4cf6031d251551a00d143e971 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_316bef3d20766c7d559a560814b5a561 = $(`<div id="html_316bef3d20766c7d559a560814b5a561" style="width: 100.0%; height: 100.0%;"><b>Chimtengo 2</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_35cfe6f4cf6031d251551a00d143e971.setContent(html_316bef3d20766c7d559a560814b5a561);
+            
+        
+
+        circle_marker_2267b15439ca224141fe8c66d6635fc9.bindPopup(popup_35cfe6f4cf6031d251551a00d143e971)
+        ;
+
+        
+    
+    
+            circle_marker_2267b15439ca224141fe8c66d6635fc9.bindTooltip(
+                `<div>
+                     Chimtengo 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be95985bf1a66dbc924061a939f64f56 = L.circleMarker(
+                [-15.5330818, 35.1145524],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_5aa0484d3956106301fc6e3e7123664d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0f65153556b3c359f674e1f8f6bfb95a = $(`<div id="html_0f65153556b3c359f674e1f8f6bfb95a" style="width: 100.0%; height: 100.0%;"><b>Maloya</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_5aa0484d3956106301fc6e3e7123664d.setContent(html_0f65153556b3c359f674e1f8f6bfb95a);
+            
+        
+
+        circle_marker_be95985bf1a66dbc924061a939f64f56.bindPopup(popup_5aa0484d3956106301fc6e3e7123664d)
+        ;
+
+        
+    
+    
+            circle_marker_be95985bf1a66dbc924061a939f64f56.bindTooltip(
+                `<div>
+                     Maloya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_957de9646bc9ed1b89c0f32e6e6c742f = L.circleMarker(
+                [-15.546066666666666, 35.11105],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_754a81003b75ceda920de015d92e77e2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_24a72409ed5b6d2fcba855b39d151c9a = $(`<div id="html_24a72409ed5b6d2fcba855b39d151c9a" style="width: 100.0%; height: 100.0%;"><b>Mwasama</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_754a81003b75ceda920de015d92e77e2.setContent(html_24a72409ed5b6d2fcba855b39d151c9a);
+            
+        
+
+        circle_marker_957de9646bc9ed1b89c0f32e6e6c742f.bindPopup(popup_754a81003b75ceda920de015d92e77e2)
+        ;
+
+        
+    
+    
+            circle_marker_957de9646bc9ed1b89c0f32e6e6c742f.bindTooltip(
+                `<div>
+                     Mwasama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d439830a859fda7a610eecc215c3641b = L.circleMarker(
+                [-15.535083333333333, 35.11853333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6f7e7dfcb66e210fa71d86644f4d8dd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2a54091ab91b6f1a96b27af556cadcdb = $(`<div id="html_2a54091ab91b6f1a96b27af556cadcdb" style="width: 100.0%; height: 100.0%;"><b>Ntambosimama</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot , Fruit Tree Nursery</div>`)[0];
+                popup_6f7e7dfcb66e210fa71d86644f4d8dd6.setContent(html_2a54091ab91b6f1a96b27af556cadcdb);
+            
+        
+
+        circle_marker_d439830a859fda7a610eecc215c3641b.bindPopup(popup_6f7e7dfcb66e210fa71d86644f4d8dd6)
+        ;
+
+        
+    
+    
+            circle_marker_d439830a859fda7a610eecc215c3641b.bindTooltip(
+                `<div>
+                     Ntambosimama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f83a589227c5163f6f1ae4db1b45bcc1 = L.circleMarker(
+                [-15.529, 35.11285],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_bd29192856da19c28d082d7cd39b2c64 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed148dfa934ec9ea29638e9ff0294af4 = $(`<div id="html_ed148dfa934ec9ea29638e9ff0294af4" style="width: 100.0%; height: 100.0%;"><b>Ntambosimama</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot</div>`)[0];
+                popup_bd29192856da19c28d082d7cd39b2c64.setContent(html_ed148dfa934ec9ea29638e9ff0294af4);
+            
+        
+
+        circle_marker_f83a589227c5163f6f1ae4db1b45bcc1.bindPopup(popup_bd29192856da19c28d082d7cd39b2c64)
+        ;
+
+        
+    
+    
+            circle_marker_f83a589227c5163f6f1ae4db1b45bcc1.bindTooltip(
+                `<div>
+                     Ntambosimama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6e9717d8b6b2dd12599e5bbca3fdbb81 = L.circleMarker(
+                [-15.535216666666667, 35.1186],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_33f60d12a2451022b4291b1613528291 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c217bd7aa4f9e8c55ef7321757c20942 = $(`<div id="html_c217bd7aa4f9e8c55ef7321757c20942" style="width: 100.0%; height: 100.0%;"><b>Sapanga</b><br>TA: MALOYA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_33f60d12a2451022b4291b1613528291.setContent(html_c217bd7aa4f9e8c55ef7321757c20942);
+            
+        
+
+        circle_marker_6e9717d8b6b2dd12599e5bbca3fdbb81.bindPopup(popup_33f60d12a2451022b4291b1613528291)
+        ;
+
+        
+    
+    
+            circle_marker_6e9717d8b6b2dd12599e5bbca3fdbb81.bindTooltip(
+                `<div>
+                     Sapanga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_78c00db6a26dfd931433747c9aa8afa2 = L.circleMarker(
+                [-15.629316666666666, 35.094],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_15b15dbc950610522b011c668b4784c8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_55c996fbb1c6d261788beb22a72796b6 = $(`<div id="html_55c996fbb1c6d261788beb22a72796b6" style="width: 100.0%; height: 100.0%;"><b>Chanika</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Community Access Road</div>`)[0];
+                popup_15b15dbc950610522b011c668b4784c8.setContent(html_55c996fbb1c6d261788beb22a72796b6);
+            
+        
+
+        circle_marker_78c00db6a26dfd931433747c9aa8afa2.bindPopup(popup_15b15dbc950610522b011c668b4784c8)
+        ;
+
+        
+    
+    
+            circle_marker_78c00db6a26dfd931433747c9aa8afa2.bindTooltip(
+                `<div>
+                     Chanika
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fe7f7a8e5ad98a6296436438c0f84f17 = L.circleMarker(
+                [-15.627366666666667, 35.0884],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_bfac36b97bd0625f230db73bf3cc96cb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02f67d2ccdf37efed68462f76cfce01e = $(`<div id="html_02f67d2ccdf37efed68462f76cfce01e" style="width: 100.0%; height: 100.0%;"><b>Cholokoto</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_bfac36b97bd0625f230db73bf3cc96cb.setContent(html_02f67d2ccdf37efed68462f76cfce01e);
+            
+        
+
+        circle_marker_fe7f7a8e5ad98a6296436438c0f84f17.bindPopup(popup_bfac36b97bd0625f230db73bf3cc96cb)
+        ;
+
+        
+    
+    
+            circle_marker_fe7f7a8e5ad98a6296436438c0f84f17.bindTooltip(
+                `<div>
+                     Cholokoto
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2a804ca31ebddc10a38e4a8fdf9253a8 = L.circleMarker(
+                [-15.642266666666666, 35.087583333333335],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6e9ef7906c91f3ecc3b9dd5f7825e3da = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_23d08b3987461c1523a0e44a2530b7e4 = $(`<div id="html_23d08b3987461c1523a0e44a2530b7e4" style="width: 100.0%; height: 100.0%;"><b>Kadewere</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_6e9ef7906c91f3ecc3b9dd5f7825e3da.setContent(html_23d08b3987461c1523a0e44a2530b7e4);
+            
+        
+
+        circle_marker_2a804ca31ebddc10a38e4a8fdf9253a8.bindPopup(popup_6e9ef7906c91f3ecc3b9dd5f7825e3da)
+        ;
+
+        
+    
+    
+            circle_marker_2a804ca31ebddc10a38e4a8fdf9253a8.bindTooltip(
+                `<div>
+                     Kadewere
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54d614f835eafcd6ce3572d559d9e8c2 = L.circleMarker(
+                [-15.634, 35.07215],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6a4cafd23f413c972bd6be9cfea6170e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fec70097f59f6785e6e1665ac5240092 = $(`<div id="html_fec70097f59f6785e6e1665ac5240092" style="width: 100.0%; height: 100.0%;"><b>Makata</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_6a4cafd23f413c972bd6be9cfea6170e.setContent(html_fec70097f59f6785e6e1665ac5240092);
+            
+        
+
+        circle_marker_54d614f835eafcd6ce3572d559d9e8c2.bindPopup(popup_6a4cafd23f413c972bd6be9cfea6170e)
+        ;
+
+        
+    
+    
+            circle_marker_54d614f835eafcd6ce3572d559d9e8c2.bindTooltip(
+                `<div>
+                     Makata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4210af8f2143038b6661784d7c1930a3 = L.circleMarker(
+                [-15.643166666666668, 35.086016666666666],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b397e9c26506aa2fef62edfc21e6b6fa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c84364f58685e0dde93bc86121a420aa = $(`<div id="html_c84364f58685e0dde93bc86121a420aa" style="width: 100.0%; height: 100.0%;"><b>Masilikali</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_b397e9c26506aa2fef62edfc21e6b6fa.setContent(html_c84364f58685e0dde93bc86121a420aa);
+            
+        
+
+        circle_marker_4210af8f2143038b6661784d7c1930a3.bindPopup(popup_b397e9c26506aa2fef62edfc21e6b6fa)
+        ;
+
+        
+    
+    
+            circle_marker_4210af8f2143038b6661784d7c1930a3.bindTooltip(
+                `<div>
+                     Masilikali
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e74d6a6252beb90292c5fdf4a1d1747 = L.circleMarker(
+                [-15.621266666666667, 35.07568333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_95e2918b2a1f0e11cdf39dd8da90f3bd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_872e6772c569e4e571cbec82dfc83bf9 = $(`<div id="html_872e6772c569e4e571cbec82dfc83bf9" style="width: 100.0%; height: 100.0%;"><b>Mili</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Community Access Road</div>`)[0];
+                popup_95e2918b2a1f0e11cdf39dd8da90f3bd.setContent(html_872e6772c569e4e571cbec82dfc83bf9);
+            
+        
+
+        circle_marker_3e74d6a6252beb90292c5fdf4a1d1747.bindPopup(popup_95e2918b2a1f0e11cdf39dd8da90f3bd)
+        ;
+
+        
+    
+    
+            circle_marker_3e74d6a6252beb90292c5fdf4a1d1747.bindTooltip(
+                `<div>
+                     Mili
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ced8101ddf668e274e282e1329b937a0 = L.circleMarker(
+                [-15.621633333333333, 35.08958333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_1ecb1c9360ba4008fcc0012540e5d97f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c852ec9e5dbfe31dc0c429b614cf2c2b = $(`<div id="html_c852ec9e5dbfe31dc0c429b614cf2c2b" style="width: 100.0%; height: 100.0%;"><b>Ntambomlombwa</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_1ecb1c9360ba4008fcc0012540e5d97f.setContent(html_c852ec9e5dbfe31dc0c429b614cf2c2b);
+            
+        
+
+        circle_marker_ced8101ddf668e274e282e1329b937a0.bindPopup(popup_1ecb1c9360ba4008fcc0012540e5d97f)
+        ;
+
+        
+    
+    
+            circle_marker_ced8101ddf668e274e282e1329b937a0.bindTooltip(
+                `<div>
+                     Ntambomlombwa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0b1638a8d2c0a5eeb1fa2062730436b7 = L.circleMarker(
+                [-15.640233333333333, 35.091433333333335],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_0cd57d9576cd12d592a6bf7ab44c47c6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bf0d6e3c1f00a91f415e4d700489c87d = $(`<div id="html_bf0d6e3c1f00a91f415e4d700489c87d" style="width: 100.0%; height: 100.0%;"><b>Saili</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_0cd57d9576cd12d592a6bf7ab44c47c6.setContent(html_bf0d6e3c1f00a91f415e4d700489c87d);
+            
+        
+
+        circle_marker_0b1638a8d2c0a5eeb1fa2062730436b7.bindPopup(popup_0cd57d9576cd12d592a6bf7ab44c47c6)
+        ;
+
+        
+    
+    
+            circle_marker_0b1638a8d2c0a5eeb1fa2062730436b7.bindTooltip(
+                `<div>
+                     Saili
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1d2ded9258b367e95f01b6bf2f2acbce = L.circleMarker(
+                [-15.642966666666666, 35.09875],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_36d8f5dfbe24dec89e88534e3cb09427 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_912bdf61ec3b793f70e0e9031dae78c5 = $(`<div id="html_912bdf61ec3b793f70e0e9031dae78c5" style="width: 100.0%; height: 100.0%;"><b>Staya</b><br>TA: MAKATA<br>Activities: Swales, Checkdam, Woodlot, Deep Trench</div>`)[0];
+                popup_36d8f5dfbe24dec89e88534e3cb09427.setContent(html_912bdf61ec3b793f70e0e9031dae78c5);
+            
+        
+
+        circle_marker_1d2ded9258b367e95f01b6bf2f2acbce.bindPopup(popup_36d8f5dfbe24dec89e88534e3cb09427)
+        ;
+
+        
+    
+    
+            circle_marker_1d2ded9258b367e95f01b6bf2f2acbce.bindTooltip(
+                `<div>
+                     Staya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_30bc5812d7839760a7dfbb48073eb4d0 = L.circleMarker(
+                [-15.565966666666666, 35.07301666666667],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_2578fb6e28dc499cb1bc8d9fd9ed18ca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_620090f74889cf4804dce918caec8e24 = $(`<div id="html_620090f74889cf4804dce918caec8e24" style="width: 100.0%; height: 100.0%;"><b>Chikwewe</b><br>TA: FRED<br>Activities: Swales,  Road, forest enrichment, eyebrows</div>`)[0];
+                popup_2578fb6e28dc499cb1bc8d9fd9ed18ca.setContent(html_620090f74889cf4804dce918caec8e24);
+            
+        
+
+        circle_marker_30bc5812d7839760a7dfbb48073eb4d0.bindPopup(popup_2578fb6e28dc499cb1bc8d9fd9ed18ca)
+        ;
+
+        
+    
+    
+            circle_marker_30bc5812d7839760a7dfbb48073eb4d0.bindTooltip(
+                `<div>
+                     Chikwewe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7da2f4ed443187869a9c5cb0e38e74e8 = L.circleMarker(
+                [-15.56625, 35.10295],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_4d5fec71a9f9e683b864ff1af551700a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1e46ed775378c5ebed2c985e4cc30ec6 = $(`<div id="html_1e46ed775378c5ebed2c985e4cc30ec6" style="width: 100.0%; height: 100.0%;"><b>Fred 1</b><br>TA: FRED<br>Activities: Swales,  Road, forest enrichment, eyebrows, fruits nursery, Deep Trench</div>`)[0];
+                popup_4d5fec71a9f9e683b864ff1af551700a.setContent(html_1e46ed775378c5ebed2c985e4cc30ec6);
+            
+        
+
+        circle_marker_7da2f4ed443187869a9c5cb0e38e74e8.bindPopup(popup_4d5fec71a9f9e683b864ff1af551700a)
+        ;
+
+        
+    
+    
+            circle_marker_7da2f4ed443187869a9c5cb0e38e74e8.bindTooltip(
+                `<div>
+                     Fred 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e11491440be37d9c4588f66fae652eb = L.circleMarker(
+                [-15.571216666666666, 35.10581666666667],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_bb931f82946371fe40d18b6a65807f9b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_898852a71967b54020bd97476ecd3e63 = $(`<div id="html_898852a71967b54020bd97476ecd3e63" style="width: 100.0%; height: 100.0%;"><b>Fred 2</b><br>TA: FRED<br>Activities: Swales,  Road, forest enrichment, eyebrows</div>`)[0];
+                popup_bb931f82946371fe40d18b6a65807f9b.setContent(html_898852a71967b54020bd97476ecd3e63);
+            
+        
+
+        circle_marker_2e11491440be37d9c4588f66fae652eb.bindPopup(popup_bb931f82946371fe40d18b6a65807f9b)
+        ;
+
+        
+    
+    
+            circle_marker_2e11491440be37d9c4588f66fae652eb.bindTooltip(
+                `<div>
+                     Fred 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_174dc113270cd931405003dac44f07d4 = L.circleMarker(
+                [-15.557666666666666, 35.10041666666667],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_150550a6962a6957fa6099bc9e92bf0c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_76773e53e5e1fcbaa40e8f4056a2ca84 = $(`<div id="html_76773e53e5e1fcbaa40e8f4056a2ca84" style="width: 100.0%; height: 100.0%;"><b>Fred 3</b><br>TA: FRED<br>Activities: Swales,  Road, forest enrichment, eyebrows</div>`)[0];
+                popup_150550a6962a6957fa6099bc9e92bf0c.setContent(html_76773e53e5e1fcbaa40e8f4056a2ca84);
+            
+        
+
+        circle_marker_174dc113270cd931405003dac44f07d4.bindPopup(popup_150550a6962a6957fa6099bc9e92bf0c)
+        ;
+
+        
+    
+    
+            circle_marker_174dc113270cd931405003dac44f07d4.bindTooltip(
+                `<div>
+                     Fred 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da36cf475ef8ad052ee6ab1a1fbff17e = L.circleMarker(
+                [-15.550483333333334, 35.10093333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_a82290f7622afa918f867851c6438173 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9071521eea26583ba504e46a26853cc1 = $(`<div id="html_9071521eea26583ba504e46a26853cc1" style="width: 100.0%; height: 100.0%;"><b>Manjomo</b><br>TA: FRED<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_a82290f7622afa918f867851c6438173.setContent(html_9071521eea26583ba504e46a26853cc1);
+            
+        
+
+        circle_marker_da36cf475ef8ad052ee6ab1a1fbff17e.bindPopup(popup_a82290f7622afa918f867851c6438173)
+        ;
+
+        
+    
+    
+            circle_marker_da36cf475ef8ad052ee6ab1a1fbff17e.bindTooltip(
+                `<div>
+                     Manjomo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_670698f1951fa28ff542a3e15996388e = L.circleMarker(
+                [-15.57515, 35.076683333333335],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_73d982f60f19fc304299ef254c775980 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_20227c8ed6dbb07da4de51ac371e2b36 = $(`<div id="html_20227c8ed6dbb07da4de51ac371e2b36" style="width: 100.0%; height: 100.0%;"><b>Mbirima</b><br>TA: FRED<br>Activities: Swales, forest enrishment, Check Dams</div>`)[0];
+                popup_73d982f60f19fc304299ef254c775980.setContent(html_20227c8ed6dbb07da4de51ac371e2b36);
+            
+        
+
+        circle_marker_670698f1951fa28ff542a3e15996388e.bindPopup(popup_73d982f60f19fc304299ef254c775980)
+        ;
+
+        
+    
+    
+            circle_marker_670698f1951fa28ff542a3e15996388e.bindTooltip(
+                `<div>
+                     Mbirima
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff5c7e9082b2be7996ca2b94273fe02e = L.circleMarker(
+                [-15.561666666666667, 35.0594],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_90294eaa12fe9146dd495d667dcfa5f8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1024e8d3b29d703cd07d3c2228dd54e9 = $(`<div id="html_1024e8d3b29d703cd07d3c2228dd54e9" style="width: 100.0%; height: 100.0%;"><b>Nahawa</b><br>TA: FRED<br>Activities: Swales,  forest enrishment, Check Dams</div>`)[0];
+                popup_90294eaa12fe9146dd495d667dcfa5f8.setContent(html_1024e8d3b29d703cd07d3c2228dd54e9);
+            
+        
+
+        circle_marker_ff5c7e9082b2be7996ca2b94273fe02e.bindPopup(popup_90294eaa12fe9146dd495d667dcfa5f8)
+        ;
+
+        
+    
+    
+            circle_marker_ff5c7e9082b2be7996ca2b94273fe02e.bindTooltip(
+                `<div>
+                     Nahawa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ec2e5e16783491f13c7b610be0eedfe8 = L.circleMarker(
+                [-15.575166666666666, 35.07673333333334],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_24e1bbc29be077aed8698b8cd34e1741 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4d0a6898eb9f491bdab4b5d4de5dff2 = $(`<div id="html_b4d0a6898eb9f491bdab4b5d4de5dff2" style="width: 100.0%; height: 100.0%;"><b>Namwalisiyo</b><br>TA: FRED<br>Activities: Swales, forest enrishment, Check Dams</div>`)[0];
+                popup_24e1bbc29be077aed8698b8cd34e1741.setContent(html_b4d0a6898eb9f491bdab4b5d4de5dff2);
+            
+        
+
+        circle_marker_ec2e5e16783491f13c7b610be0eedfe8.bindPopup(popup_24e1bbc29be077aed8698b8cd34e1741)
+        ;
+
+        
+    
+    
+            circle_marker_ec2e5e16783491f13c7b610be0eedfe8.bindTooltip(
+                `<div>
+                     Namwalisiyo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_63bb133f9ff0e828efadef6ed436dd43 = L.circleMarker(
+                [-15.550483333333334, 35.10093333333333],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_70d2afd2833a76016a6833892f7c0079 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d787910c10a910edae94086b70e8cfc8 = $(`<div id="html_d787910c10a910edae94086b70e8cfc8" style="width: 100.0%; height: 100.0%;"><b>Ntocha</b><br>TA: FRED<br>Activities: Swales, Deep trench, forest enrishment, Check Dams</div>`)[0];
+                popup_70d2afd2833a76016a6833892f7c0079.setContent(html_d787910c10a910edae94086b70e8cfc8);
+            
+        
+
+        circle_marker_63bb133f9ff0e828efadef6ed436dd43.bindPopup(popup_70d2afd2833a76016a6833892f7c0079)
+        ;
+
+        
+    
+    
+            circle_marker_63bb133f9ff0e828efadef6ed436dd43.bindTooltip(
+                `<div>
+                     Ntocha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc44d8e73c5bb2c41a7ba42a8179821e = L.circleMarker(
+                [-15.5966, 35.0841],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_d04810c813946c543d53ab5aa370edb2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_391fce035cdea23e6fb58ca8f7fbb943 = $(`<div id="html_391fce035cdea23e6fb58ca8f7fbb943" style="width: 100.0%; height: 100.0%;"><b>Chapola</b><br>TA: Mtotera<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_d04810c813946c543d53ab5aa370edb2.setContent(html_391fce035cdea23e6fb58ca8f7fbb943);
+            
+        
+
+        circle_marker_fc44d8e73c5bb2c41a7ba42a8179821e.bindPopup(popup_d04810c813946c543d53ab5aa370edb2)
+        ;
+
+        
+    
+    
+            circle_marker_fc44d8e73c5bb2c41a7ba42a8179821e.bindTooltip(
+                `<div>
+                     Chapola
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f03516c4e60cafd63c795d42623071fd = L.circleMarker(
+                [-15.600716666666667, 35.09375],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_ca37c60bccc44f7db17ed5838eed4228 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bfbabbcbab4e0e9fa86476e312efab05 = $(`<div id="html_bfbabbcbab4e0e9fa86476e312efab05" style="width: 100.0%; height: 100.0%;"><b>Chiizola</b><br>TA: Mtotera<br>Activities: Swales, forest enrishment</div>`)[0];
+                popup_ca37c60bccc44f7db17ed5838eed4228.setContent(html_bfbabbcbab4e0e9fa86476e312efab05);
+            
+        
+
+        circle_marker_f03516c4e60cafd63c795d42623071fd.bindPopup(popup_ca37c60bccc44f7db17ed5838eed4228)
+        ;
+
+        
+    
+    
+            circle_marker_f03516c4e60cafd63c795d42623071fd.bindTooltip(
+                `<div>
+                     Chiizola
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7e7b117459dcb9fabbf7a53cfb12dcff = L.circleMarker(
+                [-15.590333333333334, 35.076816666666666],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_347790265e307fe225904f5828742b7c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_85faabf48971887331ee5c6868bc3625 = $(`<div id="html_85faabf48971887331ee5c6868bc3625" style="width: 100.0%; height: 100.0%;"><b>Domwe</b><br>TA: Mtotera<br>Activities: Swales, Deep trench, forest enrishment, Fruit Tree Nursery.Community Woodlot, Riverbank Protection</div>`)[0];
+                popup_347790265e307fe225904f5828742b7c.setContent(html_85faabf48971887331ee5c6868bc3625);
+            
+        
+
+        circle_marker_7e7b117459dcb9fabbf7a53cfb12dcff.bindPopup(popup_347790265e307fe225904f5828742b7c)
+        ;
+
+        
+    
+    
+            circle_marker_7e7b117459dcb9fabbf7a53cfb12dcff.bindTooltip(
+                `<div>
+                     Domwe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_159e85f67c0ae15dbcdafdcc30ffeff1 = L.circleMarker(
+                [-15.595, 35.08088333333333],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_fe7843373487a8db4287b565d5b9b186 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed4c8320ca05a26516d0744075f70598 = $(`<div id="html_ed4c8320ca05a26516d0744075f70598" style="width: 100.0%; height: 100.0%;"><b>Gawaza</b><br>TA: Mtotera<br>Activities: Swales, forest enrishment,Vetiva Nursery.Community Woodlot, Riverbank Protection</div>`)[0];
+                popup_fe7843373487a8db4287b565d5b9b186.setContent(html_ed4c8320ca05a26516d0744075f70598);
+            
+        
+
+        circle_marker_159e85f67c0ae15dbcdafdcc30ffeff1.bindPopup(popup_fe7843373487a8db4287b565d5b9b186)
+        ;
+
+        
+    
+    
+            circle_marker_159e85f67c0ae15dbcdafdcc30ffeff1.bindTooltip(
+                `<div>
+                     Gawaza
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_544a4d99d7a94dbf36f7ba92e112d96f = L.circleMarker(
+                [-15.588433333333333, 35.0781],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b7f9a2a87ac1d73579a85fa14d2321c7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_447ded8fe29f4c5c8565b052fe33b693 = $(`<div id="html_447ded8fe29f4c5c8565b052fe33b693" style="width: 100.0%; height: 100.0%;"><b>Majamanda</b><br>TA: Mtotera<br>Activities: Swales, Deep trench, forest enrishment, vertiver nursery and group vegetable garden</div>`)[0];
+                popup_b7f9a2a87ac1d73579a85fa14d2321c7.setContent(html_447ded8fe29f4c5c8565b052fe33b693);
+            
+        
+
+        circle_marker_544a4d99d7a94dbf36f7ba92e112d96f.bindPopup(popup_b7f9a2a87ac1d73579a85fa14d2321c7)
+        ;
+
+        
+    
+    
+            circle_marker_544a4d99d7a94dbf36f7ba92e112d96f.bindTooltip(
+                `<div>
+                     Majamanda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_397ec7c2d3673fc03ec8d3560683687b = L.circleMarker(
+                [-15.683183333333334, 35.06236666666667],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_d771310921654d78f141f3a53a28d38e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_08a96dcabe2674b6917bd9efae6b5872 = $(`<div id="html_08a96dcabe2674b6917bd9efae6b5872" style="width: 100.0%; height: 100.0%;"><b>Mpopo</b><br>TA: Mtotera<br>Activities: Swales, Deep trench,Woodlot</div>`)[0];
+                popup_d771310921654d78f141f3a53a28d38e.setContent(html_08a96dcabe2674b6917bd9efae6b5872);
+            
+        
+
+        circle_marker_397ec7c2d3673fc03ec8d3560683687b.bindPopup(popup_d771310921654d78f141f3a53a28d38e)
+        ;
+
+        
+    
+    
+            circle_marker_397ec7c2d3673fc03ec8d3560683687b.bindTooltip(
+                `<div>
+                     Mpopo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72ed2f962d97f55554dc54aab2db858c = L.circleMarker(
+                [-15.606333333333334, 35.087466666666664],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_514d0eff31f999a9856476a2c4193a66 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e94066d5a6ff5b38e3f163b696670cd6 = $(`<div id="html_e94066d5a6ff5b38e3f163b696670cd6" style="width: 100.0%; height: 100.0%;"><b>Msukwa</b><br>TA: Mtotera<br>Activities: Swales, forest enrishment, woodlot Check Dams, Road</div>`)[0];
+                popup_514d0eff31f999a9856476a2c4193a66.setContent(html_e94066d5a6ff5b38e3f163b696670cd6);
+            
+        
+
+        circle_marker_72ed2f962d97f55554dc54aab2db858c.bindPopup(popup_514d0eff31f999a9856476a2c4193a66)
+        ;
+
+        
+    
+    
+            circle_marker_72ed2f962d97f55554dc54aab2db858c.bindTooltip(
+                `<div>
+                     Msukwa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6ea10a33d724fa5e10aee858d74033ca = L.circleMarker(
+                [-15.5894, 35.083816666666664],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_ef5b7f62af06dcdcee0d7576664ff42d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_31ca9f0253c19d86635de8d8405ae441 = $(`<div id="html_31ca9f0253c19d86635de8d8405ae441" style="width: 100.0%; height: 100.0%;"><b>Mtotera</b><br>TA: Mtotera<br>Activities: Swales, forest enrishment, woodlot Check Dams</div>`)[0];
+                popup_ef5b7f62af06dcdcee0d7576664ff42d.setContent(html_31ca9f0253c19d86635de8d8405ae441);
+            
+        
+
+        circle_marker_6ea10a33d724fa5e10aee858d74033ca.bindPopup(popup_ef5b7f62af06dcdcee0d7576664ff42d)
+        ;
+
+        
+    
+    
+            circle_marker_6ea10a33d724fa5e10aee858d74033ca.bindTooltip(
+                `<div>
+                     Mtotera
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_015d1e76807330dcd73ab5b169a5b436 = L.circleMarker(
+                [-15.6145, 35.07561666666667],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_2d976aedcd007d31ffbb5988350e003e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_531b79338c3061cf59de890646eb19a9 = $(`<div id="html_531b79338c3061cf59de890646eb19a9" style="width: 100.0%; height: 100.0%;"><b>Sambuzi</b><br>TA: Mtotera<br>Activities: Swales, forest enrishment, woodlot Check Dams, Road</div>`)[0];
+                popup_2d976aedcd007d31ffbb5988350e003e.setContent(html_531b79338c3061cf59de890646eb19a9);
+            
+        
+
+        circle_marker_015d1e76807330dcd73ab5b169a5b436.bindPopup(popup_2d976aedcd007d31ffbb5988350e003e)
+        ;
+
+        
+    
+    
+            circle_marker_015d1e76807330dcd73ab5b169a5b436.bindTooltip(
+                `<div>
+                     Sambuzi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98f1799381cf5a821b5ac3ad812cdd2d = L.circleMarker(
+                [-15.616166666666667, 35.086483333333334],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_386f63919f998ccfa814549d275e08eb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d3f551318b4bdb703cc21a055959e64c = $(`<div id="html_d3f551318b4bdb703cc21a055959e64c" style="width: 100.0%; height: 100.0%;"><b>Somanje</b><br>TA: Mtotera<br>Activities: Swales, forest enrishment, woodlot Check Dams, Road</div>`)[0];
+                popup_386f63919f998ccfa814549d275e08eb.setContent(html_d3f551318b4bdb703cc21a055959e64c);
+            
+        
+
+        circle_marker_98f1799381cf5a821b5ac3ad812cdd2d.bindPopup(popup_386f63919f998ccfa814549d275e08eb)
+        ;
+
+        
+    
+    
+            circle_marker_98f1799381cf5a821b5ac3ad812cdd2d.bindTooltip(
+                `<div>
+                     Somanje
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5a217a979afc729db77fa21afcbb69d1 = L.circleMarker(
+                [-15.656733333333333, 35.106233333333336],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_8dcc482c4d5a1aa7c7c6c9472c3ef7fc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_291d367ddebf4f5749885e802d3917ea = $(`<div id="html_291d367ddebf4f5749885e802d3917ea" style="width: 100.0%; height: 100.0%;"><b>Chalimba</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_8dcc482c4d5a1aa7c7c6c9472c3ef7fc.setContent(html_291d367ddebf4f5749885e802d3917ea);
+            
+        
+
+        circle_marker_5a217a979afc729db77fa21afcbb69d1.bindPopup(popup_8dcc482c4d5a1aa7c7c6c9472c3ef7fc)
+        ;
+
+        
+    
+    
+            circle_marker_5a217a979afc729db77fa21afcbb69d1.bindTooltip(
+                `<div>
+                     Chalimba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d99330369be2c9bbd7f5b6d13dccf3be = L.circleMarker(
+                [-15.6686492, 35.0943228],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_7a1094af2d3d154ae71f5c40df144f81 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4684ebff3dd80c4a36abd752171f05fd = $(`<div id="html_4684ebff3dd80c4a36abd752171f05fd" style="width: 100.0%; height: 100.0%;"><b>Chilipa</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_7a1094af2d3d154ae71f5c40df144f81.setContent(html_4684ebff3dd80c4a36abd752171f05fd);
+            
+        
+
+        circle_marker_d99330369be2c9bbd7f5b6d13dccf3be.bindPopup(popup_7a1094af2d3d154ae71f5c40df144f81)
+        ;
+
+        
+    
+    
+            circle_marker_d99330369be2c9bbd7f5b6d13dccf3be.bindTooltip(
+                `<div>
+                     Chilipa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0f5b0c1c6adf86ab85e86a4ad22bd7c = L.circleMarker(
+                [-15.653333333333334, 35.104483333333334],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_ec3896d5a16f1c5d15c3a78d159dad5e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_62196c6f14b55d3befaa4ea710168b3e = $(`<div id="html_62196c6f14b55d3befaa4ea710168b3e" style="width: 100.0%; height: 100.0%;"><b>Gomani</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_ec3896d5a16f1c5d15c3a78d159dad5e.setContent(html_62196c6f14b55d3befaa4ea710168b3e);
+            
+        
+
+        circle_marker_e0f5b0c1c6adf86ab85e86a4ad22bd7c.bindPopup(popup_ec3896d5a16f1c5d15c3a78d159dad5e)
+        ;
+
+        
+    
+    
+            circle_marker_e0f5b0c1c6adf86ab85e86a4ad22bd7c.bindTooltip(
+                `<div>
+                     Gomani
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72fc01795b0f89fe3e00af81e2f04fad = L.circleMarker(
+                [-15.667483333333333, 35.09616666666667],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_9f6f413e1281f3d79bc9348835e72917 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_45aafac5fbd1e46fe7601e76c8d85607 = $(`<div id="html_45aafac5fbd1e46fe7601e76c8d85607" style="width: 100.0%; height: 100.0%;"><b>Lanjemesi</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_9f6f413e1281f3d79bc9348835e72917.setContent(html_45aafac5fbd1e46fe7601e76c8d85607);
+            
+        
+
+        circle_marker_72fc01795b0f89fe3e00af81e2f04fad.bindPopup(popup_9f6f413e1281f3d79bc9348835e72917)
+        ;
+
+        
+    
+    
+            circle_marker_72fc01795b0f89fe3e00af81e2f04fad.bindTooltip(
+                `<div>
+                     Lanjemesi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_75d50b255c75e5a202c2b8d627f834de = L.circleMarker(
+                [-15.6561, 35.10241666666667],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_83e1c5605dd5306315d06e5b1215221b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e1bb5c2ab6292d4bf8b26c68c112120b = $(`<div id="html_e1bb5c2ab6292d4bf8b26c68c112120b" style="width: 100.0%; height: 100.0%;"><b>Makochera</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_83e1c5605dd5306315d06e5b1215221b.setContent(html_e1bb5c2ab6292d4bf8b26c68c112120b);
+            
+        
+
+        circle_marker_75d50b255c75e5a202c2b8d627f834de.bindPopup(popup_83e1c5605dd5306315d06e5b1215221b)
+        ;
+
+        
+    
+    
+            circle_marker_75d50b255c75e5a202c2b8d627f834de.bindTooltip(
+                `<div>
+                     Makochera
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_456f17e6fb5693c9fbc3a7e87a50a6c7 = L.circleMarker(
+                [-15.660183333333332, 35.0988],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_894b82bc6e293a5875975ba0446381a5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c33be016b5ba43fc570fa1e9a5f31efb = $(`<div id="html_c33be016b5ba43fc570fa1e9a5f31efb" style="width: 100.0%; height: 100.0%;"><b>Malopa</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_894b82bc6e293a5875975ba0446381a5.setContent(html_c33be016b5ba43fc570fa1e9a5f31efb);
+            
+        
+
+        circle_marker_456f17e6fb5693c9fbc3a7e87a50a6c7.bindPopup(popup_894b82bc6e293a5875975ba0446381a5)
+        ;
+
+        
+    
+    
+            circle_marker_456f17e6fb5693c9fbc3a7e87a50a6c7.bindTooltip(
+                `<div>
+                     Malopa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6fa1ab4406b80d48ddfcf16343ca5ae3 = L.circleMarker(
+                [-15.65605, 35.102383333333336],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_884c3af802eb54793b9dade0e0dc8cc3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dd9d333e40506d23cadddd855265717c = $(`<div id="html_dd9d333e40506d23cadddd855265717c" style="width: 100.0%; height: 100.0%;"><b>Mbembere</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_884c3af802eb54793b9dade0e0dc8cc3.setContent(html_dd9d333e40506d23cadddd855265717c);
+            
+        
+
+        circle_marker_6fa1ab4406b80d48ddfcf16343ca5ae3.bindPopup(popup_884c3af802eb54793b9dade0e0dc8cc3)
+        ;
+
+        
+    
+    
+            circle_marker_6fa1ab4406b80d48ddfcf16343ca5ae3.bindTooltip(
+                `<div>
+                     Mbembere
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4d91a20a0df0f4a2529d1bfe26a5c34e = L.circleMarker(
+                [-15.64675, 35.10791666666667],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_5ac3c834088646483c515d8201d6008a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_488404897aa8523f1bffefa359aa611a = $(`<div id="html_488404897aa8523f1bffefa359aa611a" style="width: 100.0%; height: 100.0%;"><b>Ngambo</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_5ac3c834088646483c515d8201d6008a.setContent(html_488404897aa8523f1bffefa359aa611a);
+            
+        
+
+        circle_marker_4d91a20a0df0f4a2529d1bfe26a5c34e.bindPopup(popup_5ac3c834088646483c515d8201d6008a)
+        ;
+
+        
+    
+    
+            circle_marker_4d91a20a0df0f4a2529d1bfe26a5c34e.bindTooltip(
+                `<div>
+                     Ngambo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_888cf262b4dee48be14c5fb15d0b2bee = L.circleMarker(
+                [-15.6580063, 35.1046141],
+                {"bubblingMouseEvents": true, "color": "pink", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "pink", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_f78d58371dceeec0f78ae734114c44e3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ab8659100ba9c48d5854ac67fe8abb00 = $(`<div id="html_ab8659100ba9c48d5854ac67fe8abb00" style="width: 100.0%; height: 100.0%;"><b>Njeranga</b><br>TA: Chilipa<br>Activities: Swales, Deep trench, forest enrishment</div>`)[0];
+                popup_f78d58371dceeec0f78ae734114c44e3.setContent(html_ab8659100ba9c48d5854ac67fe8abb00);
+            
+        
+
+        circle_marker_888cf262b4dee48be14c5fb15d0b2bee.bindPopup(popup_f78d58371dceeec0f78ae734114c44e3)
+        ;
+
+        
+    
+    
+            circle_marker_888cf262b4dee48be14c5fb15d0b2bee.bindTooltip(
+                `<div>
+                     Njeranga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dff7cfd81afaa483098f263f5e0e4bbb = L.circleMarker(
+                [-15.686388888888889, 35.11083333333333],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_e8ec560e3486bde817cc654af0df9373 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_72635b9c79190e9d432d6345a38e9b96 = $(`<div id="html_72635b9c79190e9d432d6345a38e9b96" style="width: 100.0%; height: 100.0%;"><b>Chabwinja 2</b><br>TA: Chimbiya<br>Activities: Swales, Woodlot, vetiver nursery,  group vegetabe garden</div>`)[0];
+                popup_e8ec560e3486bde817cc654af0df9373.setContent(html_72635b9c79190e9d432d6345a38e9b96);
+            
+        
+
+        circle_marker_dff7cfd81afaa483098f263f5e0e4bbb.bindPopup(popup_e8ec560e3486bde817cc654af0df9373)
+        ;
+
+        
+    
+    
+            circle_marker_dff7cfd81afaa483098f263f5e0e4bbb.bindTooltip(
+                `<div>
+                     Chabwinja 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34a74caccafc4a3d7fe4749a16a0937f = L.circleMarker(
+                [-15.69, 35.120555555555555],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6cb91741ed6f7e6a1760c85ce2e98c5c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb80310cbf2c7b5a1353d120b9f1ff3e = $(`<div id="html_eb80310cbf2c7b5a1353d120b9f1ff3e" style="width: 100.0%; height: 100.0%;"><b>Chimbiya</b><br>TA: Chimbiya<br>Activities: Swales, Woodlot</div>`)[0];
+                popup_6cb91741ed6f7e6a1760c85ce2e98c5c.setContent(html_eb80310cbf2c7b5a1353d120b9f1ff3e);
+            
+        
+
+        circle_marker_34a74caccafc4a3d7fe4749a16a0937f.bindPopup(popup_6cb91741ed6f7e6a1760c85ce2e98c5c)
+        ;
+
+        
+    
+    
+            circle_marker_34a74caccafc4a3d7fe4749a16a0937f.bindTooltip(
+                `<div>
+                     Chimbiya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e8e1ce097065d537c7ba08c53b0b7ce = L.circleMarker(
+                [-15.698611111111111, 35.09527777777778],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_3e6543c942a66031510b7f4df94249b7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d33ecb182055b3280027dbd2616dd476 = $(`<div id="html_d33ecb182055b3280027dbd2616dd476" style="width: 100.0%; height: 100.0%;"><b>Chisinga</b><br>TA: Chimbiya<br>Activities: Swales, Deep trench</div>`)[0];
+                popup_3e6543c942a66031510b7f4df94249b7.setContent(html_d33ecb182055b3280027dbd2616dd476);
+            
+        
+
+        circle_marker_4e8e1ce097065d537c7ba08c53b0b7ce.bindPopup(popup_3e6543c942a66031510b7f4df94249b7)
+        ;
+
+        
+    
+    
+            circle_marker_4e8e1ce097065d537c7ba08c53b0b7ce.bindTooltip(
+                `<div>
+                     Chisinga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_612f9dcd2fbe63fa3d89a087c2222872 = L.circleMarker(
+                [-15.695277777777777, 35.11388888888889],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_568c47730f9973b18d9c90440cbe20bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fcc26ab59d27a79325a9d10afc9767c9 = $(`<div id="html_fcc26ab59d27a79325a9d10afc9767c9" style="width: 100.0%; height: 100.0%;"><b>Malupa</b><br>TA: Chimbiya<br>Activities: Swales, Deep trench</div>`)[0];
+                popup_568c47730f9973b18d9c90440cbe20bf.setContent(html_fcc26ab59d27a79325a9d10afc9767c9);
+            
+        
+
+        circle_marker_612f9dcd2fbe63fa3d89a087c2222872.bindPopup(popup_568c47730f9973b18d9c90440cbe20bf)
+        ;
+
+        
+    
+    
+            circle_marker_612f9dcd2fbe63fa3d89a087c2222872.bindTooltip(
+                `<div>
+                     Malupa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d141dca21a02d0b173414d807240c551 = L.circleMarker(
+                [-15.67861111111111, 35.10722222222223],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_3ce35d672dfa239f2781784be23afa63 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6e924e08b06a0978aeb0c0c1e5544fb9 = $(`<div id="html_6e924e08b06a0978aeb0c0c1e5544fb9" style="width: 100.0%; height: 100.0%;"><b>Matemba</b><br>TA: Chimbiya<br>Activities: Swales</div>`)[0];
+                popup_3ce35d672dfa239f2781784be23afa63.setContent(html_6e924e08b06a0978aeb0c0c1e5544fb9);
+            
+        
+
+        circle_marker_d141dca21a02d0b173414d807240c551.bindPopup(popup_3ce35d672dfa239f2781784be23afa63)
+        ;
+
+        
+    
+    
+            circle_marker_d141dca21a02d0b173414d807240c551.bindTooltip(
+                `<div>
+                     Matemba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_78b21d5bafec6f20d3dce71957d64f6d = L.circleMarker(
+                [-15.688333333333334, 35.11888888888889],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b16d9b7d3593cf850c09b7decf2c4772 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1284f9f61e10707430da6611c1372cd3 = $(`<div id="html_1284f9f61e10707430da6611c1372cd3" style="width: 100.0%; height: 100.0%;"><b>Mphwere</b><br>TA: Chimbiya<br>Activities: Swales, Deep trench, group vegetabe garden</div>`)[0];
+                popup_b16d9b7d3593cf850c09b7decf2c4772.setContent(html_1284f9f61e10707430da6611c1372cd3);
+            
+        
+
+        circle_marker_78b21d5bafec6f20d3dce71957d64f6d.bindPopup(popup_b16d9b7d3593cf850c09b7decf2c4772)
+        ;
+
+        
+    
+    
+            circle_marker_78b21d5bafec6f20d3dce71957d64f6d.bindTooltip(
+                `<div>
+                     Mphwere
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aa2694f88414100bb5614c8378051700 = L.circleMarker(
+                [-15.680555555555555, 35.11194444444445],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_2b911c326a454145fe620856f9c20fb2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d77dab804dec354634e7155c4d52b6ac = $(`<div id="html_d77dab804dec354634e7155c4d52b6ac" style="width: 100.0%; height: 100.0%;"><b>Nkondo</b><br>TA: Chimbiya<br>Activities: Swales, Deep trench</div>`)[0];
+                popup_2b911c326a454145fe620856f9c20fb2.setContent(html_d77dab804dec354634e7155c4d52b6ac);
+            
+        
+
+        circle_marker_aa2694f88414100bb5614c8378051700.bindPopup(popup_2b911c326a454145fe620856f9c20fb2)
+        ;
+
+        
+    
+    
+            circle_marker_aa2694f88414100bb5614c8378051700.bindTooltip(
+                `<div>
+                     Nkondo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_70e136910f7b8ff9c1fe4682eec36a06 = L.circleMarker(
+                [-15.695555555555556, 35.09444444444445],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_59d054257a2403d3f74fa520bc0eda99 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_341704accec73e495e8651d4f8bfed42 = $(`<div id="html_341704accec73e495e8651d4f8bfed42" style="width: 100.0%; height: 100.0%;"><b>Phoya</b><br>TA: Chimbiya<br>Activities: Swales, Deep trench</div>`)[0];
+                popup_59d054257a2403d3f74fa520bc0eda99.setContent(html_341704accec73e495e8651d4f8bfed42);
+            
+        
+
+        circle_marker_70e136910f7b8ff9c1fe4682eec36a06.bindPopup(popup_59d054257a2403d3f74fa520bc0eda99)
+        ;
+
+        
+    
+    
+            circle_marker_70e136910f7b8ff9c1fe4682eec36a06.bindTooltip(
+                `<div>
+                     Phoya
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_798573e3a9c27d0419e19a55446ad50a = L.circleMarker(
+                [-15.691666666666666, 35.103611111111114],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_603c30ece35ffe0865efa1f3f7d6299c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ec5e70cf710c1dad576c96aea216f783 = $(`<div id="html_ec5e70cf710c1dad576c96aea216f783" style="width: 100.0%; height: 100.0%;"><b>Sambani</b><br>TA: Chimbiya<br>Activities: Swales, Tree nursary, vertiver nursery</div>`)[0];
+                popup_603c30ece35ffe0865efa1f3f7d6299c.setContent(html_ec5e70cf710c1dad576c96aea216f783);
+            
+        
+
+        circle_marker_798573e3a9c27d0419e19a55446ad50a.bindPopup(popup_603c30ece35ffe0865efa1f3f7d6299c)
+        ;
+
+        
+    
+    
+            circle_marker_798573e3a9c27d0419e19a55446ad50a.bindTooltip(
+                `<div>
+                     Sambani
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_153404a3651bd1fc2507dada2ab134d9 = L.circleMarker(
+                [-15.684166666666666, 35.10333333333333],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_b2388f7f73e0ff2fd94c2c5abae4cf93 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_539955428caadf8e8069ba2377693712 = $(`<div id="html_539955428caadf8e8069ba2377693712" style="width: 100.0%; height: 100.0%;"><b>Tukulasakwata</b><br>TA: Chimbiya<br>Activities: Swales, Deep trench, Woodlot, Riverbank, road</div>`)[0];
+                popup_b2388f7f73e0ff2fd94c2c5abae4cf93.setContent(html_539955428caadf8e8069ba2377693712);
+            
+        
+
+        circle_marker_153404a3651bd1fc2507dada2ab134d9.bindPopup(popup_b2388f7f73e0ff2fd94c2c5abae4cf93)
+        ;
+
+        
+    
+    
+            circle_marker_153404a3651bd1fc2507dada2ab134d9.bindTooltip(
+                `<div>
+                     Tukulasakwata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fca477998c5b607abf1875680ce33284 = L.circleMarker(
+                [-15.685833333333333, 35.10138888888889],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_28a55144ebc429f4e4ceddf7d4d4a90e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_08c50ac72936b6cb91a218492a6697e3 = $(`<div id="html_08c50ac72936b6cb91a218492a6697e3" style="width: 100.0%; height: 100.0%;"><b>Chawuwalikomba</b><br>TA: Masaka<br>Activities: Swales,  Woodlot</div>`)[0];
+                popup_28a55144ebc429f4e4ceddf7d4d4a90e.setContent(html_08c50ac72936b6cb91a218492a6697e3);
+            
+        
+
+        circle_marker_fca477998c5b607abf1875680ce33284.bindPopup(popup_28a55144ebc429f4e4ceddf7d4d4a90e)
+        ;
+
+        
+    
+    
+            circle_marker_fca477998c5b607abf1875680ce33284.bindTooltip(
+                `<div>
+                     Chawuwalikomba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6c090209c6b8579f969a55d987691085 = L.circleMarker(
+                [-15.662777777777778, 35.10444444444445],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_f80c5e409629fe8310607655d185bc09 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c1639131552316456f666b68ac75a8b7 = $(`<div id="html_c1639131552316456f666b68ac75a8b7" style="width: 100.0%; height: 100.0%;"><b>Chinkonde</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot</div>`)[0];
+                popup_f80c5e409629fe8310607655d185bc09.setContent(html_c1639131552316456f666b68ac75a8b7);
+            
+        
+
+        circle_marker_6c090209c6b8579f969a55d987691085.bindPopup(popup_f80c5e409629fe8310607655d185bc09)
+        ;
+
+        
+    
+    
+            circle_marker_6c090209c6b8579f969a55d987691085.bindTooltip(
+                `<div>
+                     Chinkonde
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_52823d314cc48fbdeebfb7143d7ab5af = L.circleMarker(
+                [-15.651944444444444, 35.115833333333335],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_d229bb5f64d44ba8f65bb9e5cb0aca9e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6aef5a6f5051b1db8fbc8211b53fc790 = $(`<div id="html_6aef5a6f5051b1db8fbc8211b53fc790" style="width: 100.0%; height: 100.0%;"><b>Chipande</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot</div>`)[0];
+                popup_d229bb5f64d44ba8f65bb9e5cb0aca9e.setContent(html_6aef5a6f5051b1db8fbc8211b53fc790);
+            
+        
+
+        circle_marker_52823d314cc48fbdeebfb7143d7ab5af.bindPopup(popup_d229bb5f64d44ba8f65bb9e5cb0aca9e)
+        ;
+
+        
+    
+    
+            circle_marker_52823d314cc48fbdeebfb7143d7ab5af.bindTooltip(
+                `<div>
+                     Chipande
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5043871cdcdcbc056306226c68eca382 = L.circleMarker(
+                [-15.6825, 35.093333333333334],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_c46d1497aff01a83148b3fd33b5f1c6a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bb86405e57afd2e4d7dd57ce23ffdd02 = $(`<div id="html_bb86405e57afd2e4d7dd57ce23ffdd02" style="width: 100.0%; height: 100.0%;"><b>Lichanga</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot</div>`)[0];
+                popup_c46d1497aff01a83148b3fd33b5f1c6a.setContent(html_bb86405e57afd2e4d7dd57ce23ffdd02);
+            
+        
+
+        circle_marker_5043871cdcdcbc056306226c68eca382.bindPopup(popup_c46d1497aff01a83148b3fd33b5f1c6a)
+        ;
+
+        
+    
+    
+            circle_marker_5043871cdcdcbc056306226c68eca382.bindTooltip(
+                `<div>
+                     Lichanga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_369573335d031edb88e6ed1701a819a5 = L.circleMarker(
+                [-15.659722222222223, 35.11388888888889],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_6f9131ab12e8d4350263ed02643801f2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cf58ac3febad1bcb7d84cb89340b9cfc = $(`<div id="html_cf58ac3febad1bcb7d84cb89340b9cfc" style="width: 100.0%; height: 100.0%;"><b>Masaka</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot, vetiver nursery, fruit nursery</div>`)[0];
+                popup_6f9131ab12e8d4350263ed02643801f2.setContent(html_cf58ac3febad1bcb7d84cb89340b9cfc);
+            
+        
+
+        circle_marker_369573335d031edb88e6ed1701a819a5.bindPopup(popup_6f9131ab12e8d4350263ed02643801f2)
+        ;
+
+        
+    
+    
+            circle_marker_369573335d031edb88e6ed1701a819a5.bindTooltip(
+                `<div>
+                     Masaka
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_85959695b4ae5c5718952e216e7d9eb9 = L.circleMarker(
+                [-15.681388888888888, 35.105000000000004],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_9c0e804231e8fef22ba483c732f9eacb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8bfc1d1b67c18a117e8c841790ed9b76 = $(`<div id="html_8bfc1d1b67c18a117e8c841790ed9b76" style="width: 100.0%; height: 100.0%;"><b>Nakawa</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot</div>`)[0];
+                popup_9c0e804231e8fef22ba483c732f9eacb.setContent(html_8bfc1d1b67c18a117e8c841790ed9b76);
+            
+        
+
+        circle_marker_85959695b4ae5c5718952e216e7d9eb9.bindPopup(popup_9c0e804231e8fef22ba483c732f9eacb)
+        ;
+
+        
+    
+    
+            circle_marker_85959695b4ae5c5718952e216e7d9eb9.bindTooltip(
+                `<div>
+                     Nakawa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f6846e990d9e5a955782d712c1a22f41 = L.circleMarker(
+                [-15.678888888888888, 35.10416666666667],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_cc1a4a840e9c4e4908f9295e6039113f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0a5d261abc83f8d54d0f160ef94be617 = $(`<div id="html_0a5d261abc83f8d54d0f160ef94be617" style="width: 100.0%; height: 100.0%;"><b>Ndiomole</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot</div>`)[0];
+                popup_cc1a4a840e9c4e4908f9295e6039113f.setContent(html_0a5d261abc83f8d54d0f160ef94be617);
+            
+        
+
+        circle_marker_f6846e990d9e5a955782d712c1a22f41.bindPopup(popup_cc1a4a840e9c4e4908f9295e6039113f)
+        ;
+
+        
+    
+    
+            circle_marker_f6846e990d9e5a955782d712c1a22f41.bindTooltip(
+                `<div>
+                     Ndiomole
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_edc25f1dcf6a742d354a48fbb0a2e4b7 = L.circleMarker(
+                [-15.672777777777776, 35.100833333333334],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_f466352a9c3076e5169899bf3de3c8e7);
+        
+    
+        var popup_92f598d123aeef978d13b83c94ab83f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_36c4318043e0dd45310bfee57f987d42 = $(`<div id="html_36c4318043e0dd45310bfee57f987d42" style="width: 100.0%; height: 100.0%;"><b>Simon</b><br>TA: Masaka<br>Activities: Swales, Checkdam,  Woodlot</div>`)[0];
+                popup_92f598d123aeef978d13b83c94ab83f5.setContent(html_36c4318043e0dd45310bfee57f987d42);
+            
+        
+
+        circle_marker_edc25f1dcf6a742d354a48fbb0a2e4b7.bindPopup(popup_92f598d123aeef978d13b83c94ab83f5)
+        ;
+
+        
+    
+    
+            circle_marker_edc25f1dcf6a742d354a48fbb0a2e4b7.bindTooltip(
+                `<div>
+                     Simon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_f466352a9c3076e5169899bf3de3c8e7.addTo(map_64b24fe1b2e48daf7a51dc2ed2f61af8);
+        
+    
+            var layer_control_6c91fdb59498ade92e56d969b28819fe_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_2fb53cc28f85b02ec32f3378f60b25c4,
+                },
+                overlays :  {
+                    "FFA Sites" : marker_cluster_f466352a9c3076e5169899bf3de3c8e7,
+                },
+            };
+            let layer_control_6c91fdb59498ade92e56d969b28819fe = L.control.layers(
+                layer_control_6c91fdb59498ade92e56d969b28819fe_layers.base_layers,
+                layer_control_6c91fdb59498ade92e56d969b28819fe_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_64b24fe1b2e48daf7a51dc2ed2f61af8);
+
+        
+</script>
 </html>
